@@ -142,6 +142,19 @@ tbody tr:hover td,tbody tr.chosen td { box-shadow:inset 0 0 0 500px var(--wash);
 .curve td small { display:block; color:var(--muted) }
 dialog { color:var(--ink); background:var(--panel); border:1px solid var(--glint); width:min(640px,92vw); padding:0; border-radius:10px; margin:11vh auto 0; max-height:78vh }
 dialog::backdrop { background:#050709ac; backdrop-filter:blur(4px) }
+.trial-images { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:16px; margin:20px 0 }
+.trial-images figure { margin:0; min-width:0; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:var(--panel) }
+.trial-images figure:only-child { width:min(100%,820px); justify-self:center }
+.trial-images figure:hover,.trial-images figure:focus-within { border-color:var(--gold) }
+.trial-images button { display:block; width:100%; height:auto; cursor:zoom-in }
+.trial-images img { display:block; width:100%; height:auto }
+.trial-images figcaption { padding:9px 14px; font-size:14px; color:var(--muted); text-align:center }
+.trial-viewer { margin:auto; width:fit-content; max-width:96vw; max-height:96vh }
+.trial-viewer>div:first-child { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:6px 14px; font-size:14px }
+.trial-viewer button { flex:none; width:52px; color:var(--gold); border:1px solid var(--glint) }
+.trial-viewport { overflow:auto; max-height:80vh; max-width:95vw; overscroll-behavior:contain }
+.trial-viewport img { display:block; margin:auto; max-width:95vw; max-height:80vh; cursor:zoom-in }
+.trial-viewport img.original { max-width:none; max-height:none; cursor:zoom-out }
 form { display:flex; gap:12px; padding:12px 16px; align-items:center; border-bottom:1px solid var(--rule) }
 form input { min-width:0; flex:1; outline:none!important }
 .results { max-height:60vh; overflow:auto; font-size:14px }

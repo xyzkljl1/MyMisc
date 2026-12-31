@@ -157,6 +157,37 @@
   });
 
   const dialog = one('dialog'), input = one('dialog input'), results = one('.results');
+  const shots = all('.trial-images button');
+  if (shots.length) {
+    const viewer = el('dialog'), picture = el('img'), caption = el('span');
+    const bar = el('div'), close = el('button', '关闭'), viewport = el('div');
+    viewer.className = 'trial-viewer';
+    caption.id = 'trial-caption';
+    viewer.setAttribute('aria-labelledby', caption.id);
+    viewport.className = 'trial-viewport';
+    bar.append(caption, close);
+    viewport.append(picture);
+    viewer.append(bar, viewport);
+    document.body.append(viewer);
+    close.onclick = () => viewer.close();
+    viewer.onclick = event => {
+      if (event.target === viewer || event.target === viewport) viewer.close();
+    };
+    picture.onclick = event => {
+      const x = event.offsetX / picture.width, y = event.offsetY / picture.height;
+      if (picture.classList.toggle('original')) {
+        viewport.scrollLeft = x * picture.width - viewport.clientWidth / 2;
+        viewport.scrollTop = y * picture.height - viewport.clientHeight / 2;
+      }
+    };
+    for (const shot of shots) shot.onclick = () => {
+      const image = shot.querySelector('img');
+      picture.classList.remove('original');
+      picture.src = image.src;
+      caption.textContent = picture.alt = image.alt;
+      viewer.showModal();
+    };
+  }
   let cursor = -1;
   function search() {
     const q = input.value.trim().toLowerCase();
