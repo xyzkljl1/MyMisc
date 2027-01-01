@@ -57,7 +57,7 @@ article { padding:34px 0 22vh; min-width:0 }
 h1 { color:var(--title); margin:0; font:700 clamp(32px,3.1vw,50px)/1.3 var(--serif); letter-spacing:.045em }
 h1 small { display:block; font:normal clamp(18px,1.55vw,23px)/1.55 var(--serif); margin:10px 0 0 -.23em; color:var(--gold); letter-spacing:.1em }
 .banner strong { display:block; margin-top:20px; font-weight:400; font-size:14px; color:var(--muted) }
-h2,h3,h4,h5 { display:flex; align-items:baseline; gap:.55em; color:var(--title); line-height:1.5; letter-spacing:.02em; font-weight:650; margin:32px 0 14px }
+h2,h3,h4,h5,h6 { display:flex; align-items:baseline; gap:.55em; color:var(--title); line-height:1.5; letter-spacing:.02em; font-weight:650; margin:32px 0 14px }
 article :is(h2,h3,h4,h5)::before { content:""; flex:none; align-self:flex-start; background:var(--gold) }
 h2 { font-size:clamp(24px,2.25vw,32px); margin:52px 0 22px; padding-bottom:12px; border-bottom:1px solid var(--glint) }
 h2::before { width:.45em; height:.45em; margin:.52em .08em 0 .1em }
@@ -67,6 +67,7 @@ h4 { font-size:19px; color:var(--gold) }
 h4::before { width:.85em; height:2px; margin-top:.7em }
 h5 { font-size:16px; margin:24px 0 10px; font-weight:600 }
 article h5::before { width:.42em; height:.42em; margin-top:.54em; background:transparent; border:1.5px solid var(--gold) }
+h6 { font-size:15px; margin:20px 0 10px; font-weight:600; color:var(--gold) }
 p { margin:12px 0 }
 strong { font-weight:600; color:var(--title) }
 .term { font-weight:normal; color:var(--gold) }
@@ -255,7 +256,7 @@ mark { color:var(--gold); background:var(--wash); font-weight:bold }
     #79ff88 7px 9px,#ffdc48 9px 11px,#ff5399 11px 13px,transparent 13px);
   filter:drop-shadow(0 0 4px #ff7ada);
 }
-.rainbow :is(.brand,h1,h2,h3,h4,h5) {
+.rainbow :is(.brand,h1,h2,h3,h4,h5,h6) {
   background:var(--spectrum) 0 0/200% 100%;
   -webkit-background-clip:text; background-clip:text; color:transparent;
   text-shadow:0 0 16px #fa64ff66;
@@ -310,7 +311,7 @@ mark { color:var(--gold); background:var(--wash); font-weight:bold }
     position:relative; z-index:-1;
     animation:rainbow-spin 12s linear infinite;
   }
-  .rainbow :is(.brand,h1,h2,h3,h4,h5),.rainbow header::after {
+  .rainbow :is(.brand,h1,h2,h3,h4,h5,h6),.rainbow header::after {
     background-size:50% 100%;
     animation:rainbow-sweep 1.6s linear infinite,rainbow-spark 1.2s ease-in-out infinite;
   }
