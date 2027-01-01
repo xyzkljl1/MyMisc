@@ -11,194 +11,197 @@
 <button type="button" class="theme" title="切换主题" aria-label="切换主题"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
 </div></header>
 <div class="layout">
-<aside class="chapters"><div class="caption">章节导航</div><nav aria-label="章节导航"><a href="#总公式"><b class="diamond"></b>总公式</a><details><summary><a href="#计算方式说明"><b class="diamond"></b>计算方式说明</a></summary><div><a href="#merge-合并规则">MERGE 合并规则</a><a href="#plerp-分段线性函数">PLERP 分段线性函数</a><a href="#绘卷特殊规则正面与负面效果强化">绘卷特殊规则「正面与负面效果强化」</a></div></details><details><summary><a href="#基础伤害-v"><b>V</b>基础伤害</a></summary><div><details><summary><a href="#初始伤害-v₀">初始伤害 V₀</a></summary><div><a href="#属性强度">属性强度</a><a href="#部位吸收率">部位吸收率</a><details><summary><a href="#动作值">动作值</a></summary><div><a href="#属性动作值">属性动作值</a></div></details><details><summary><a href="#攻击力倍率">攻击力倍率</a></summary><div><a href="#非守护灵攻击力倍率">非守护灵攻击力倍率</a><a href="#守护灵攻击力倍率">守护灵攻击力倍率</a></div></details></div></details><details><summary><a href="#攻防差修正-g">攻防差修正 g</a></summary><div><details><summary><a href="#攻击力-a">攻击力 a</a></summary><div><a href="#基础攻击力">基础攻击力</a><a href="#主手魂核徒手级别补正">主手/魂核/徒手级别补正</a><a href="#近距离远程攻击力面板欺诈">近距离/远程攻击力面板欺诈</a></div></details></div></details></div></details><details><summary><a href="#被动增伤-a"><b>A</b>被动增伤</a></summary><div><a href="#a区增伤上限">A区增伤上限</a><a href="#xx伤害词条">XX伤害词条</a><a href="#伤害反映">伤害反映</a><a href="#奥义">奥义</a><a href="#琢技增伤">琢技增伤</a><a href="#其它增伤">其它增伤</a></div></details><details><summary><a href="#临时增伤-b"><b>B</b>临时增伤</a></summary><div><a href="#近战增益">近战增益</a><a href="#武技增益">武技增益</a><a href="#敢死背水与狂乱增益仅物理近战伤害">敢死背水与狂乱增益（仅物理近战伤害）</a><details><summary><a href="#造成伤害状态与空手加成">造成伤害状态与空手加成</a></summary><div><a href="#造成伤害增加">造成伤害增加</a><a href="#造成伤害减少">造成伤害减少</a><a href="#宿心升华">宿心升华</a><a href="#拳力符">拳力符</a></div></details><a href="#多才多艺增益">多才多艺增益</a><a href="#忍术增益">忍术增益</a></div></details><details><summary><a href="#背击风格与武技强化修正-c"><b>C</b>背击风格与武技强化修正</a></summary><div><a href="#视作武士风格的攻击">视作武士风格的攻击</a><a href="#背击和偷袭修正">背击和偷袭修正</a><a href="#武技强化修正">武技强化修正</a><a href="#投射物修正">投射物修正</a></div></details><details><summary><a href="#敌人临时承伤-d"><b>D</b>敌人临时承伤</a></summary><div><a href="#增伤debuff">增伤debuff</a></div></details><a href="#钝击惩罚-e"><b>E</b>钝击惩罚</a><details><summary><a href="#术力地狱常暗修正-f"><b>F</b>术力地狱常暗修正</a></summary><div><a href="#术力倍率">术力倍率</a><a href="#地狱武器武技低血量修正">地狱武器/武技低血量修正</a><a href="#地狱修正">地狱修正</a></div></details><details><summary><a href="#间接加成-g"><b>G</b>间接加成</a></summary><div><a href="#九十九化身守护灵技使役符伤害">九十九化身/守护灵技/使役符伤害</a></div></details><details><summary><a href="#伤害吸收率-h"><b>H</b>伤害吸收率</a></summary><div><a href="#攻击类型吸收率仅物理">攻击类型吸收率（仅物理）</a></div></details><details><summary><a href="#实战伤害试算"><b class="diamond"></b>实战伤害试算</a></summary><div><a href="#攻击力与防御力">攻击力与防御力</a><a href="#v-基础伤害">V　基础伤害</a><a href="#a-被动增伤">A　被动增伤</a><a href="#临时增伤-b-与背击风格修正-c">临时增伤 B 与背击风格修正 C</a><a href="#其余乘区-dh">其余乘区 D～H</a><a href="#计算结果与实测对照">计算结果与实测对照</a></div></details></nav><div class="caption">附录</div><nav aria-label="附录"><details><summary><a href="ratings.html"><b class="diamond"></b>D-A效果速查表</a></summary><div><details><summary><a href="ratings.html#武器与能力值">武器与能力值</a></summary><div><a href="ratings.html#伤害反映敏捷">伤害反映（敏捷）</a><a href="ratings.html#对伤害的反映体心刚武技智咒">对伤害的反映（体、心、刚、武、技、智、咒）</a><a href="ratings.html#伤害反映爱用度">伤害反映（爱用度）</a><a href="ratings.html#伤害反映装备重量">伤害反映（装备重量）</a><a href="ratings.html#武技伤害反映精力残量">武技伤害反映（精力残量）</a><a href="ratings.html#连续攻击伤害增加">连续攻击伤害增加</a><a href="ratings.html#伤害反映打倒敌人数">伤害反映（打倒敌人数）</a><a href="ratings.html#对攻击力的反映琢技威力">对攻击力的反映（琢技威力）</a><a href="ratings.html#绝妙追杀-一般近战">绝妙追杀 · 一般近战</a><a href="ratings.html#绝妙追杀-追击或近身刺击判定">绝妙追杀 · 追击或近身刺击判定</a><a href="ratings.html#视无装备的部位数增加伤害">视无装备的部位数增加伤害</a><a href="ratings.html#不可违背武士道">不可违背武士道</a><a href="ratings.html#伤害反映弓伤害">伤害反映（弓伤害）</a><a href="ratings.html#对攻击力的反映火枪伤害大炮伤害">对攻击力的反映（火枪伤害、大炮伤害）</a></div></details><details><summary><a href="ratings.html#术状态与属性">术、状态与属性</a></summary><div><a href="ratings.html#伤害反映阴阳术术力忍术威力">伤害反映（阴阳术术力、忍术威力）</a><a href="ratings.html#幻术伤害技守护灵技伤害咒">幻术伤害（技）、守护灵技伤害（咒）</a><a href="ratings.html#伤害反映正面效果数">伤害反映（正面效果数）</a><a href="ratings.html#伤害反映负面效果数">伤害反映（负面效果数）</a><a href="ratings.html#对攻击力的反映不易被敌人发现">对攻击力的反映（不易被敌人发现）</a><a href="ratings.html#伤害反映毒抗性">伤害反映（毒抗性）</a><a href="ratings.html#伤害反映灵力">伤害反映（灵力）</a><a href="ratings.html#伤害反映精华槽">伤害反映（精华槽）</a><a href="ratings.html#伤害反映幸运">伤害反映（幸运）</a><a href="ratings.html#攻击反映获得金钱增加率">攻击反映（获得金钱增加率）</a><a href="ratings.html#攻击反映精力恢复速度">攻击反映（精力恢复速度）</a></div></details></div></details><details><summary><a href="projectiles.html"><b class="diamond"></b>投射物系数表</a></summary><div><a href="projectiles.html#忍术">忍术</a><a href="projectiles.html#阴阳术">阴阳术</a></div></details><a href="effects.html"><b class="diamond"></b>增伤区反向速查表</a><a href="moves.html"><b class="diamond"></b>动作值表</a></nav></aside>
+<aside class="chapters"><div class="caption">章节导航</div><nav aria-label="章节导航"><a href="#总公式"><b class="diamond"></b>总公式</a><details><summary><a href="#计算方式说明"><b class="diamond"></b>计算方式说明</a></summary><div><a href="#merge-合并规则">MERGE 合并规则</a><a href="#plerp-分段线性函数">PLERP 分段线性函数</a><a href="#绘卷特殊规则正面与负面效果强化">绘卷特殊规则「正面与负面效果强化」</a></div></details><details><summary><a href="#基础伤害-v"><b>V</b>基础伤害</a></summary><div><details><summary><a href="#初始伤害-v₀">初始伤害 V₀</a></summary><div><a href="#属性强度">属性强度</a><a href="#部位吸收率">部位吸收率</a><details><summary><a href="#动作值">动作值</a></summary><div><a href="#属性动作值">属性动作值</a></div></details><details><summary><a href="#攻击力倍率">攻击力倍率</a></summary><div><a href="#非守护灵攻击力倍率">非守护灵攻击力倍率</a><a href="#守护灵攻击力倍率">守护灵攻击力倍率</a></div></details></div></details><details><summary><a href="#攻防差修正-g">攻防差修正 g</a></summary><div><details><summary><a href="#攻击力-a">攻击力 a</a></summary><div><a href="#基础攻击力">基础攻击力</a><a href="#主手魂核徒手级别补正">主手/魂核/徒手级别补正</a><a href="#近距离远程攻击力面板欺诈">近距离/远程攻击力面板欺诈</a></div></details></div></details></div></details><details><summary><a href="#被动增伤-a"><b>A</b>被动增伤</a></summary><div><a href="#a区增伤上限">A区增伤上限</a><a href="#xx伤害词条">XX伤害词条</a><a href="#伤害反映">伤害反映</a><a href="#奥义">奥义</a><a href="#琢技增伤">琢技增伤</a><a href="#其它增伤">其它增伤</a></div></details><details><summary><a href="#临时增伤-b"><b>B</b>临时增伤</a></summary><div><a href="#近战增益">近战增益</a><a href="#武技增益">武技增益</a><a href="#敢死背水与狂乱增益仅物理近战伤害">敢死背水与狂乱增益（仅物理近战伤害）</a><details><summary><a href="#造成伤害状态与空手加成">造成伤害状态与空手加成</a></summary><div><a href="#造成伤害增加">造成伤害增加</a><a href="#造成伤害减少">造成伤害减少</a><a href="#宿心升华">宿心升华</a><a href="#拳力符">拳力符</a></div></details><a href="#多才多艺增益">多才多艺增益</a><a href="#忍术增益">忍术增益</a></div></details><details><summary><a href="#背击风格与武技强化修正-c"><b>C</b>背击风格与武技强化修正</a></summary><div><a href="#视作武士风格的攻击">视作武士风格的攻击</a><a href="#背击和偷袭修正">背击和偷袭修正</a><a href="#武技强化修正">武技强化修正</a><a href="#投射物修正">投射物修正</a></div></details><details><summary><a href="#敌人临时承伤-d"><b>D</b>敌人临时承伤</a></summary><div><a href="#增伤debuff">增伤debuff</a></div></details><a href="#钝击惩罚-e"><b>E</b>钝击惩罚</a><details><summary><a href="#术力地狱常暗修正-f"><b>F</b>术力地狱常暗修正</a></summary><div><a href="#术力倍率">术力倍率</a><a href="#地狱武器武技低血量修正">地狱武器/武技低血量修正</a><a href="#地狱修正">地狱修正</a></div></details><details><summary><a href="#间接加成-g"><b>G</b>间接加成</a></summary><div><a href="#九十九化身守护灵技使役符伤害">九十九化身/守护灵技/使役符伤害</a></div></details><details><summary><a href="#伤害吸收率-h"><b>H</b>伤害吸收率</a></summary><div><a href="#攻击类型吸收率仅物理">攻击类型吸收率（仅物理）</a></div></details><a href="#格挡修正-i"><b>I</b>格挡修正</a><details><summary><a href="#实战伤害试算"><b class="diamond"></b>实战伤害试算</a></summary><div><a href="#攻击力与防御力">攻击力与防御力</a><a href="#v-基础伤害">V　基础伤害</a><a href="#a-被动增伤">A　被动增伤</a><a href="#临时增伤-b-与背击风格修正-c">临时增伤 B 与背击风格修正 C</a><a href="#其余乘区-dh">其余乘区 D～H</a><a href="#计算结果与实测对照">计算结果与实测对照</a></div></details></nav><div class="caption">附录</div><nav aria-label="附录"><details><summary><a href="ratings.html"><b class="diamond"></b>D-A效果速查表</a></summary><div><details><summary><a href="ratings.html#武器与能力值">武器与能力值</a></summary><div><a href="ratings.html#伤害反映敏捷">伤害反映（敏捷）</a><a href="ratings.html#对伤害的反映体心刚武技智咒">对伤害的反映（体、心、刚、武、技、智、咒）</a><a href="ratings.html#伤害反映爱用度">伤害反映（爱用度）</a><a href="ratings.html#伤害反映装备重量">伤害反映（装备重量）</a><a href="ratings.html#武技伤害反映精力残量">武技伤害反映（精力残量）</a><a href="ratings.html#连续攻击伤害增加">连续攻击伤害增加</a><a href="ratings.html#伤害反映打倒敌人数">伤害反映（打倒敌人数）</a><a href="ratings.html#对攻击力的反映琢技威力">对攻击力的反映（琢技威力）</a><a href="ratings.html#绝妙追杀-一般近战">绝妙追杀 · 一般近战</a><a href="ratings.html#绝妙追杀-追击或近身刺击判定">绝妙追杀 · 追击或近身刺击判定</a><a href="ratings.html#视无装备的部位数增加伤害">视无装备的部位数增加伤害</a><a href="ratings.html#不可违背武士道">不可违背武士道</a><a href="ratings.html#伤害反映弓伤害">伤害反映（弓伤害）</a><a href="ratings.html#对攻击力的反映火枪伤害大炮伤害">对攻击力的反映（火枪伤害、大炮伤害）</a></div></details><details><summary><a href="ratings.html#术状态与属性">术、状态与属性</a></summary><div><a href="ratings.html#伤害反映阴阳术术力忍术威力">伤害反映（阴阳术术力、忍术威力）</a><a href="ratings.html#幻术伤害技守护灵技伤害咒">幻术伤害（技）、守护灵技伤害（咒）</a><a href="ratings.html#伤害反映正面效果数">伤害反映（正面效果数）</a><a href="ratings.html#伤害反映负面效果数">伤害反映（负面效果数）</a><a href="ratings.html#对攻击力的反映不易被敌人发现">对攻击力的反映（不易被敌人发现）</a><a href="ratings.html#伤害反映毒抗性">伤害反映（毒抗性）</a><a href="ratings.html#伤害反映灵力">伤害反映（灵力）</a><a href="ratings.html#伤害反映精华槽">伤害反映（精华槽）</a><a href="ratings.html#伤害反映幸运">伤害反映（幸运）</a><a href="ratings.html#攻击反映获得金钱增加率">攻击反映（获得金钱增加率）</a><a href="ratings.html#攻击反映精力恢复速度">攻击反映（精力恢复速度）</a></div></details></div></details><details><summary><a href="projectiles.html"><b class="diamond"></b>投射物系数表</a></summary><div><a href="projectiles.html#忍术">忍术</a><a href="projectiles.html#阴阳术">阴阳术</a></div></details><a href="effects.html"><b class="diamond"></b>增伤区反向速查表</a><a href="moves.html"><b class="diamond"></b>动作值表</a></nav></aside>
 <article><div class="banner"><h1>《仁王 3》伤害公式</h1><strong>PC 3.01.01</strong></div><div class="intro">
-<p id="line-5">本文只展示玩家对敌人(非尸狂)的直接伤害，不讨论DOT、精力伤害及异常累积，伤害以单次命中为单位独立结算。未考虑格挡，格挡减伤在最后扣血前单独结算</p>
-<p id="line-6">基于&quot;实际可能遇到的情形&quot;进行了简化和等价变换。尸狂会通过装备获得词条、抗性等使计算公式变复杂，这些部分对研究其他敌人没有帮助，因此下文排除尸狂。</p>
-<p id="line-7">文中提到的加成除特殊说明均为不计入绘卷规则“正面与负面效果强化”时的数值。带评级的效果先合并评级，再按最终评级(以角色状态面板为准)计算效果。</p>
-<p id="line-8">互斥的Buff组按各自的规则择一生效，取最高/最先/最后均有可能，见具体Buff说明。</p>
-<p id="line-9">部分投掷武技如霹雳、合岚，算作近战攻击但不算本体攻击，吃近距离伤害但不吃近距离伤害（无伤）等效果，下文标注本体判定的加成都要求必须是本体攻击。但乱伐轮的投掷、夜叉岚的幻象、皓月棍的落雷等仍算本体攻击。守护灵技不算本体攻击。</p>
-<p id="line-10">部分投射物不会继承本体修正。所有投射物都无法取得本体状态，计算相应加成时使用默认值(如地狱武技的血量修正)。</p>
-<p id="line-11">公式全部来源自GPT逆向工程，辅以实机测试，但是范围太大测试无法完全覆盖，或有错漏。</p>
+<p id="line-5">本文只展示玩家对敌人(非尸狂)的直接伤害，不讨论DOT、精力伤害及异常累积，伤害以单次命中为单位独立结算。</p>
+<p id="line-6">基于&quot;实际可能遇到的情形&quot;进行了简化和等价变换。</p>
+<p id="line-7">尸狂会通过装备获得词条、抗性等使计算公式变复杂，这些部分对研究其他敌人没有帮助，因此下文排除尸狂(其它人形敌人即使有装备也不会获得其效果)。</p>
+<p id="line-8">文中提到的加成除特殊说明均为不计入绘卷规则“正面与负面效果强化”时的数值。</p>
+<p id="line-9">多个带评级的同名效果，先合并评级再按合并后的评级计算效果。<code class="expression">合并后的评级为(最高评级 <i>+</i> 效果数量 - 1)</code>，例如 A/D-/D- 合并为比A高2级的AA-；A/A-/A-也是合并为AA-。</p>
+<p id="line-10">互斥的Buff组按各自的规则择一生效，取最高/最先/最后均有可能，见具体Buff说明。</p>
+<p id="line-11">部分投掷武技如霹雳、合岚，算作近战攻击但不算本体攻击，吃近距离伤害但不吃近距离伤害（无伤）等效果，下文标注本体判定的加成都要求必须是本体攻击。但乱伐轮的投掷、夜叉岚的幻象、皓月棍的落雷等仍算本体攻击。守护灵技不算本体攻击。</p>
+<p id="line-12">部分投射物不会继承本体修正。</p>
+<p id="line-13">公式全部来源自GPT逆向工程，辅以实机测试，但是范围太大测试无法完全覆盖，或有错漏。</p>
 </div>
 <h2 id="总公式">总公式</h2>
-<pre tabindex="0" id="line-15"><code>总伤害 <i>=</i> 物理伤害 <i>+</i> 属性伤害
+<pre tabindex="0" id="line-17"><code>总伤害 <i>=</i> 向下取整(物理伤害 <i>+</i> 属性伤害)
 物理/属性伤害 <i>=</i> 向下取整(
     <a href="#基础伤害-v">基础伤害 V</a> <i>×</i> <a href="#被动增伤-a">被动增伤 A</a> <i>×</i> <a href="#临时增伤-b">临时增伤 B</a>
     <i>×</i> <a href="#背击风格与武技强化修正-c">背击风格与武技强化修正 C</a> <i>×</i> <a href="#敌人临时承伤-d">敌人临时承伤 D</a> <i>×</i> <a href="#钝击惩罚-e">钝击惩罚 E</a>
     <i>×</i> <a href="#术力地狱常暗修正-f">术力地狱常暗修正 F</a> <i>×</i> <a href="#间接加成-g">间接加成 G</a> <i>×</i> <a href="#伤害吸收率-h">伤害吸收率 H</a>
-)</code></pre>
-<p id="line-24"><strong>物理与属性分别代入各自的因数，独立取整后再相加。</strong></p>
-<p id="line-28"><strong>基础伤害 V</strong>：动作值、肉质、攻防等决定的基础伤害。</p>
-<p id="line-30"><strong>被动增伤 A</strong>：词条、套装、武家、奥义、机制等带来的被动增伤。</p>
-<p id="line-32"><strong>临时增伤 B</strong>：我方Buff带来的临时增伤效果。</p>
-<p id="line-34"><strong>背击风格与武技强化修正 C</strong>：背击、偷袭、风格（武士/忍者）、神宝强化武技、地狱武技加成、投射物修正。</p>
-<p id="line-36"><strong>敌人临时承伤 D</strong>：敌人的debuff、一难强化等效果。</p>
-<p id="line-38"><strong>钝击惩罚 E</strong>：钝击的物理伤害修正。</p>
-<p id="line-40"><strong>术力地狱常暗修正 F</strong>：术力倍率、地狱、常暗、地狱武器/武技相关加成。</p>
-<p id="line-42"><strong>间接加成 G</strong>：守护灵、九九、使役符相关效果，及双属性武器的修正。</p>
-<p id="line-44"><strong>伤害吸收率 H</strong>：由敌人类型、动作和受到的攻击类型决定。</p>
+) <i>×</i> <a href="#格挡修正-i">格挡修正 I</a></code></pre>
+<p id="line-26"><strong>物理与属性分别代入各自的因数，独立取整后再相加。</strong></p>
+<p id="line-30"><strong>基础伤害 V</strong>：动作值、肉质、攻防等决定的基础伤害。</p>
+<p id="line-32"><strong>被动增伤 A</strong>：词条、套装、武家、奥义、机制等带来的被动增伤。</p>
+<p id="line-34"><strong>临时增伤 B</strong>：我方Buff带来的临时增伤效果。</p>
+<p id="line-36"><strong>背击风格与武技强化修正 C</strong>：背击、偷袭、风格（武士/忍者）、神宝强化武技、地狱武技加成、投射物修正。</p>
+<p id="line-38"><strong>敌人临时承伤 D</strong>：敌人的debuff、一难强化等效果。</p>
+<p id="line-40"><strong>钝击惩罚 E</strong>：钝击的物理伤害修正。</p>
+<p id="line-42"><strong>术力地狱常暗修正 F</strong>：术力倍率、地狱、常暗、地狱武器/武技相关加成。</p>
+<p id="line-44"><strong>间接加成 G</strong>：守护灵、九九、使役符相关效果，及双属性武器的修正。</p>
+<p id="line-46"><strong>伤害吸收率 H</strong>：由敌人类型、动作和受到的攻击类型决定。</p>
+<p id="line-48"><strong>格挡修正 I</strong>：格挡减伤。</p>
 <h2 id="计算方式说明">计算方式说明</h2>
 <h3 id="merge-合并规则">MERGE 合并规则</h3>
-<p id="line-48">同一&quot;乘区&quot;内的伤害修正经常使用一种特殊的合并方式，称为MERGE合并，<strong>MERGE合并遵循原则：小组内乘算，组间结果增伤加算、减伤乘算，以下用 MERGE(a, b, c) 表示一组伤害修正的最终合并结果。</strong></p>
-<p id="line-50">如果每一项都是单个增伤，则MERGE就是全部加和，如果每一项都是单个减伤，则MERGE就是全部乘算。</p>
-<p id="line-52">单项以倍率表示，例如增伤20%写成1.2，减伤20%写成0.8。</p>
-<p id="line-54">MERGE 中以逗号分隔的每一项代表一个乘算小组，内部乘算，注意其中互斥的Buff是择一生效，而不会全部加入计算。</p>
-<div class="worked-example" id="line-56">
+<p id="line-52">同一&quot;乘区&quot;内的伤害修正经常使用一种特殊的合并方式，称为MERGE合并，<strong>MERGE合并遵循原则：小组内乘算，组间结果增伤加算、减伤乘算，以下用 MERGE(a, b, c) 表示一组伤害修正的最终合并结果。</strong></p>
+<p id="line-54">如果每一项都是单个增伤，则MERGE就是全部加和，如果每一项都是单个减伤，则MERGE就是全部乘算。</p>
+<p id="line-56">单项以倍率表示，例如增伤20%写成1.2，减伤20%写成0.8。</p>
+<p id="line-58">MERGE 中以逗号分隔的每一项代表一个乘算小组，内部乘算，注意其中互斥的Buff是择一生效，而不会全部加入计算。</p>
+<div class="worked-example" id="line-60">
 <p><strong>例 1</strong><span>两个增伤效果为 +20%、+30%，属于同一个乘区（不同小组）。</span></p>
 <pre tabindex="0" class="example-formula"><code>MERGE(1.2, 1.3) <i>=</i> (1.2 <i>+</i> 1.3 <i>−</i> 1) <i>=</i> 1.5</code></pre>
 <p>最终伤害变为 1.5 倍。此时就是单纯增伤全加算。</p></div>
-<div class="worked-example" id="line-58">
+<div class="worked-example" id="line-62">
 <p><strong>例 2</strong><span>在例 1 的基础上多了一个 −20% 伤害，属于同一个乘区。</span></p>
 <pre tabindex="0" class="example-formula"><code>MERGE(1.2, 1.3, 0.8) <i>=</i> (1.2 <i>+</i> 1.3 <i>−</i> 1) <i>×</i> 0.8 <i>=</i> 1.2</code></pre>
 <p>最终伤害变为 1.2 倍。</p></div>
-<p id="line-60">注意这里的 −20% 伤害，即便跟前面的增伤处于同一个区，只要是减伤就要乘算。</p>
-<p id="line-62">同一个修正可能随数值变化时而乘算时而加算。例如部位吸收率和精力耗尽修正属于同一乘区，但部位吸收率有大于1的也有小于1的，因此二者可能是加算也可能乘算。</p>
-<div class="worked-example" id="line-64">
+<p id="line-64">注意这里的 −20% 伤害，即便跟前面的增伤处于同一个区，只要是减伤就要乘算。</p>
+<p id="line-66">同一个修正可能随数值变化时而乘算时而加算。例如部位吸收率和精力耗尽修正属于同一乘区，但部位吸收率有大于1的也有小于1的，因此二者可能是加算也可能乘算。</p>
+<div class="worked-example" id="line-68">
 <p><strong>例 3</strong><span>同一乘区内，磐石、流连为一组，狂乱、背水为另一组。假设这四个效果提供的都是增伤。</span></p>
 <pre tabindex="0" class="example-formula"><code>MERGE(磐石、流连，狂乱、背水) <i>=</i> 磐石倍率 <i>×</i> 流连倍率 <i>+</i> 狂乱倍率 <i>×</i> 背水倍率 <i>−</i> 1</code></pre>
 <p>小组内先自己乘算，再按区内规则加算/乘算。</p></div>
 <h3 id="plerp-分段线性函数">PLERP 分段线性函数</h3>
-<pre tabindex="0" id="line-68"><code>PLERP(输入值) <i>=</i> 起点对应值 <i>+</i> (终点对应值 <i>−</i> 起点对应值) <i>×</i> (输入值 <i>−</i> 区间起点) <i>÷</i> (区间终点 <i>−</i> 区间起点)</code></pre>
-<p id="line-72">游戏内曲线大量使用分段线性插值函数，即下图所示的连续折线，以下用PLERP表示</p>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;攻击力倍率&quot;,&quot;xLabel&quot;:&quot;守护灵攻击力&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;75&quot;,&quot;95&quot;,&quot;110&quot;,&quot;135&quot;,&quot;145&quot;,&quot;230&quot;,&quot;250&quot;,&quot;300&quot;,&quot;320&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;攻击力倍率&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;0.72&quot;,&quot;1.35&quot;,&quot;1.5&quot;,&quot;2.55&quot;,&quot;3.4&quot;,&quot;4.55&quot;,&quot;5.5&quot;,&quot;6.5&quot;,&quot;6.8&quot;]}]}"><table><thead><tr id="line-77"><th>守护灵攻击力</th><th class="numeric">0</th><th class="numeric">75</th><th class="numeric">95</th><th class="numeric">110</th><th class="numeric">135</th><th class="numeric">145</th><th class="numeric">230</th><th class="numeric">250</th><th class="numeric">300</th><th class="numeric">320</th></tr></thead><tbody><tr id="line-79"><td>攻击力倍率</td><td class="numeric">0</td><td class="numeric">0.72</td><td class="numeric">1.35</td><td class="numeric">1.5</td><td class="numeric">2.55</td><td class="numeric">3.4</td><td class="numeric">4.55</td><td class="numeric">5.5</td><td class="numeric">6.5</td><td class="numeric">6.8</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-72"><code>PLERP(输入值) <i>=</i> 起点对应值 <i>+</i> (终点对应值 <i>−</i> 起点对应值) <i>×</i> (输入值 <i>−</i> 区间起点) <i>÷</i> (区间终点 <i>−</i> 区间起点)</code></pre>
+<p id="line-76">游戏内曲线大量使用分段线性插值函数，即下图所示的连续折线，以下用PLERP表示</p>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;攻击力倍率&quot;,&quot;xLabel&quot;:&quot;守护灵攻击力&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;75&quot;,&quot;95&quot;,&quot;110&quot;,&quot;135&quot;,&quot;145&quot;,&quot;230&quot;,&quot;250&quot;,&quot;300&quot;,&quot;320&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;攻击力倍率&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;0.72&quot;,&quot;1.35&quot;,&quot;1.5&quot;,&quot;2.55&quot;,&quot;3.4&quot;,&quot;4.55&quot;,&quot;5.5&quot;,&quot;6.5&quot;,&quot;6.8&quot;]}]}"><table><thead><tr id="line-81"><th>守护灵攻击力</th><th class="numeric">0</th><th class="numeric">75</th><th class="numeric">95</th><th class="numeric">110</th><th class="numeric">135</th><th class="numeric">145</th><th class="numeric">230</th><th class="numeric">250</th><th class="numeric">300</th><th class="numeric">320</th></tr></thead><tbody><tr id="line-83"><td>攻击力倍率</td><td class="numeric">0</td><td class="numeric">0.72</td><td class="numeric">1.35</td><td class="numeric">1.5</td><td class="numeric">2.55</td><td class="numeric">3.4</td><td class="numeric">4.55</td><td class="numeric">5.5</td><td class="numeric">6.5</td><td class="numeric">6.8</td></tr></tbody></table></div>
 <h3 id="绘卷特殊规则正面与负面效果强化">绘卷特殊规则「正面与负面效果强化」</h3>
-<pre tabindex="0" id="line-94"><code>强化后倍率 <i>=</i> max(0, 1 <i>+</i> (原倍率 <i>−</i> 1) <i>×</i> (1 <i>+</i> 绘卷规则修正))</code></pre>
-<p id="line-98">开启该规则后，大多数正面与负面效果会获得 10%/25%/35% 的强化。例如，1.1 倍的增伤强化 35% 后变为 1.135 倍，0.9倍减伤强化35%后变为0.865倍。</p>
-<p id="line-99">受影响的效果：</p>
+<pre tabindex="0" id="line-98"><code>强化后倍率 <i>=</i> max(0, 1 <i>+</i> (原倍率 <i>−</i> 1) <i>×</i> (1 <i>+</i> 绘卷规则修正))</code></pre>
+<p id="line-102">开启该规则后，大多数正面与负面效果会获得 10%/25%/35% 的强化。例如，1.1 倍的增伤强化 35% 后变为 1.135 倍，0.9倍减伤强化35%后变为0.865倍。</p>
+<p id="line-103">受影响的效果：</p>
 <ul>
-<li id="line-100"><strong>基础伤害 V</strong>：连绵修正
+<li id="line-104"><strong>基础伤害 V</strong>：连绵修正
 </li>
-<li id="line-101"><strong>被动增伤 A</strong>：琢技增强状态、阴阳术威力增强状态、破魔矢对妖的物理增伤。
+<li id="line-105"><strong>被动增伤 A</strong>：琢技增强状态、阴阳术威力增强状态、破魔矢对妖的物理增伤。
 </li>
-<li id="line-102"><strong>临时增伤 B</strong>：除踏鸣、劫火、多艺真髓和拳力符徒手攻击修正外都受影响
+<li id="line-106"><strong>临时增伤 B</strong>：除踏鸣、劫火、多艺真髓和拳力符徒手攻击修正外都受影响
 </li>
-<li id="line-103"><strong>敌人临时承伤 D</strong>：承受伤害增加、承受属性伤害增加、水异常、混沌，以及微弱狱光的属性承伤修正。
+<li id="line-107"><strong>敌人临时承伤 D</strong>：承受伤害增加、承受属性伤害增加、水异常、混沌，以及微弱狱光的属性承伤修正。
 </li>
-<li id="line-104"><strong>术力地狱常暗修正 F</strong>：地狱修正(守护灵技)，但使用特殊算法。
+<li id="line-108"><strong>术力地狱常暗修正 F</strong>：地狱修正(守护灵技)，但使用特殊算法。
 </li>
 </ul>
-<p id="line-106">以下讨论各项效果时不再单独列出绘卷规则的影响。</p>
+<p id="line-110">以下讨论各项效果时不再单独列出绘卷规则的影响。</p>
 <h2 id="基础伤害-v">基础伤害 V</h2>
-<pre tabindex="0" id="line-111"><code>V <i>=</i> 初始伤害 V₀ <i>+</i> 攻防差修正 g</code></pre>
+<pre tabindex="0" id="line-115"><code>V <i>=</i> 初始伤害 V₀ <i>+</i> 攻防差修正 g</code></pre>
 <h3 id="初始伤害-v₀">初始伤害 V₀</h3>
-<pre tabindex="0" id="line-117"><code>V₀ <i>=</i> 5 <i>×</i> 动作值 <i>×</i> 属性强度 <i>×</i> MERGE(精力耗尽修正, 连绵修正, 部位吸收率) <i>×</i> 攻击力倍率</code></pre>
-<p id="line-127"><span class="term">精力耗尽修正</span>（仅物理）：敌人精力耗尽时为 1.1。妖怪的精力上限也归零进入可处决状态才算精力耗尽。</p>
-<p id="line-129"><span class="term">连绵修正</span>：默认为 1。手甲每层连绵 +0.05，至少有 1 层时，武技额外 +0.05（只加一次）。满层连绵时，无极（刚）额外 +0.65。</p>
+<pre tabindex="0" id="line-121"><code>V₀ <i>=</i> 5 <i>×</i> 动作值 <i>×</i> 属性强度 <i>×</i> MERGE(精力耗尽修正, 连绵修正, 部位吸收率) <i>×</i> 攻击力倍率</code></pre>
+<p id="line-131"><span class="term">精力耗尽修正</span>（仅物理）：敌人精力耗尽时为 1.1。妖怪的精力上限也归零进入可处决状态才算精力耗尽。</p>
+<p id="line-133"><span class="term">连绵修正</span>：默认为 1。手甲每层连绵 +0.05，至少有 1 层时，武技额外 +0.05（只加一次）。满层连绵时，无极（刚）额外 +0.65。</p>
 <h4 id="属性强度">属性强度</h4>
-<p id="line-121">对物理伤害取 1。阴阳术和忍术直接发出的投射物取 1。武器附魔强度取决于来源。</p>
+<p id="line-125">对物理伤害取 1。阴阳术和忍术直接发出的投射物取 1。武器附魔强度取决于来源。</p>
 <ul>
-<li id="line-123">赋予属性词条每点提供 0.01 属性强度。
+<li id="line-127">赋予属性词条每点提供 0.01 属性强度。
 </li>
-<li id="line-123-2">幻缠为 0.15。
+<li id="line-127-2">幻缠为 0.15。
 </li>
-<li id="line-123-3">附魔道具、天眼孔雀和鬼火为 0.30。
+<li id="line-127-3">附魔道具、天眼孔雀和鬼火为 0.30。
 </li>
-<li id="line-125">阴阳术附魔为 <code class="expression">0.01 <i>×</i> (向下取整(30 <i>+</i> 0.045 <i>×</i> (魂核等级 <i>+</i> 稀有度补正 <i>−</i> 1)) <i>+</i> 向下取整(阴阳术力 <i>÷</i> 100))</code>。
+<li id="line-129">阴阳术附魔为 <code class="expression">0.01 <i>×</i> (向下取整(30 <i>+</i> 0.045 <i>×</i> (魂核等级 <i>+</i> 稀有度补正 <i>−</i> 1)) <i>+</i> 向下取整(阴阳术力 <i>÷</i> 100))</code>。
 </li>
 </ul>
 <h4 id="部位吸收率">部位吸收率</h4>
-<pre tabindex="0" id="line-131"><code>部位吸收率 <i>=</i> 原吸收率                                 （原吸收率 ≤ 1）
+<pre tabindex="0" id="line-135"><code>部位吸收率 <i>=</i> 原吸收率                                 （原吸收率 ≤ 1）
            <i>=</i> 1 <i>+</i> (原吸收率 <i>−</i> 1) <i>×</i> 部位吸收率的修正    （原吸收率 &gt; 1）</code></pre>
 <ul>
-<li id="line-136">部位吸收率(肉质)默认为1。除了常驻弱点外，部分敌人在部分动作中(如小海坊主)会改变弱点部位和吸收率。
+<li id="line-140">部位吸收率(肉质)默认为1。除了常驻弱点外，部分敌人在部分动作中(如小海坊主)会改变弱点部位和吸收率。
 </li>
-<li id="line-137">部位吸收率的修正默认为 100%，薙刀镰和手甲的紫电为 45%，部分使役符的特定攻击为 0%。
+<li id="line-141">部位吸收率的修正默认为 100%，薙刀镰和手甲的紫电为 45%，部分使役符的特定攻击为 0%。
 </li>
 </ul>
 <h4 id="动作值">动作值</h4>
-<p id="line-141"><span class="term">绝妙的投掷</span>（手斧）、<span class="term">不朽的投掷</span>（手斧）和<span class="term">龙蛇棍法</span>（机关棍）直接影响动作值。例如，<span class="term">太山发止</span>满蓄力时的物理动作值为 46，随距离增加依次降至 35、25。<span class="term">绝妙的投掷</span>将初始动作值提高到 54，随后依次降至 45、35。<span class="term">不朽的投掷</span>使动作值不随距离衰减，始终使用初始值。</p>
+<p id="line-145"><span class="term">绝妙的投掷</span>（手斧）、<span class="term">不朽的投掷</span>（手斧）和<span class="term">龙蛇棍法</span>（机关棍）直接影响动作值。例如，<span class="term">太山发止</span>满蓄力时的物理动作值为 46，随距离增加依次降至 35、25。<span class="term">绝妙的投掷</span>将初始动作值提高到 54，随后依次降至 45、35。<span class="term">不朽的投掷</span>使动作值不随距离衰减，始终使用初始值。</p>
 <h5 id="属性动作值">属性动作值</h5>
 <ul>
-<li id="line-143"><span class="term">常驻赋属</span>(武技自带属性、词条赋属)使用武技的属性动作值。
+<li id="line-147"><span class="term">常驻赋属</span>(武技自带属性、词条赋属)使用武技的属性动作值。
 </li>
-<li id="line-143-2"><span class="term">临时赋属</span>(阴阳术、鬼火等)使用武技的<strong>物理</strong>动作值。
+<li id="line-147-2"><span class="term">临时赋属</span>(阴阳术、鬼火等)使用武技的<strong>物理</strong>动作值。
 <ul>
-<li id="line-144"><strong>例外</strong>是，具有<span class="term">禁止覆盖属性</span>标记/具有<span class="term">禁止临时赋属</span>标记/抓取等特殊结算的招式，临时赋属也使用属性动作值。
+<li id="line-148"><strong>例外</strong>是，具有<span class="term">禁止覆盖属性</span>标记/具有<span class="term">禁止临时赋属</span>标记/抓取等特殊结算的招式，临时赋属也使用属性动作值。
 </li>
 </ul>
 </li>
 </ul>
-<p id="line-145">例如<span class="term">后退斩</span>(枪)的物理/属性动作值为60/10，擦符将动作值放大6倍获得6倍属性伤害，而基础属性伤害提高又会进一步放大攻防差(攻防差基于基础伤害的比例衰减)，因此即使术力不高，阴阳术附魔也可以比武器附魔高出10倍以上的属性伤害。</p>
-<p id="line-146">反之，物理/属性动作值为2/10的<span class="term">飞猿</span>(枪)，则会在擦符后大幅降低属性伤害。</p>
+<p id="line-149">例如<span class="term">后退斩</span>(枪)的物理/属性动作值为60/10，擦符将动作值放大6倍获得6倍属性伤害，而基础属性伤害提高又会进一步放大攻防差(攻防差基于基础伤害的比例衰减)，因此即使术力不高，阴阳术附魔也可以比武器附魔高出10倍以上的属性伤害。</p>
+<p id="line-150">反之，物理/属性动作值为2/10的<span class="term">飞猿</span>(枪)，则会在擦符后大幅降低属性伤害。</p>
 <ul>
-<li id="line-148">具有<span class="term">禁止装备赋属</span>标记的动作如<span class="term">引波</span>(忍双刀)，装备赋属效果不会造成属性伤害，而临时赋属可以。
+<li id="line-152">具有<span class="term">禁止装备赋属</span>标记的动作如<span class="term">引波</span>(忍双刀)，装备赋属效果不会造成属性伤害，而临时赋属可以。
 </li>
-<li id="line-149">具有<span class="term">禁止覆盖属性</span>标记的动作，不会被临时/装备赋属覆盖自身的属性，绝大部分自带属性的武技具有这个标记。但是百密一疏，大斧的<span class="term">旋滑</span>接<span class="term">凶陀螺</span>(风)没有此标记，可以吃到临时赋属的效果。
+<li id="line-153">具有<span class="term">禁止覆盖属性</span>标记的动作，不会被临时/装备赋属覆盖自身的属性，绝大部分自带属性的武技具有这个标记。但是百密一疏，大斧的<span class="term">旋滑</span>接<span class="term">凶陀螺</span>(风)没有此标记，可以吃到临时赋属的效果。
 </li>
 </ul>
 <h4 id="攻击力倍率">攻击力倍率</h4>
-<p id="line-153">绝大部分攻击使用非守护灵攻击力倍率，只有守护灵技使用守护灵攻击力倍率。</p>
+<p id="line-157">绝大部分攻击使用非守护灵攻击力倍率，只有守护灵技使用守护灵攻击力倍率。</p>
 <h5 id="非守护灵攻击力倍率">非守护灵攻击力倍率</h5>
-<pre tabindex="0" id="line-157"><code>攻击力倍率 <i>=</i> PLERP(攻击力 a)</code></pre>
-<p id="line-161">攻击力使用下文提到的<a href="#攻击力-a">攻击力 a</a>。</p>
-<p id="line-163">1300~7800间攻击力收益为0.001，7800后收益降低到约43%，11000后又变回约0.001了。</p>
-<pre tabindex="0" id="line-165"><code>1300~7800之间，公式简化为攻击力倍率 <i>=</i> 1.8 <i>+</i> 0.001 <i>×</i> a</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;攻击力倍率&quot;,&quot;xLabel&quot;:&quot;攻击力&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;100&quot;,&quot;200&quot;,&quot;500&quot;,&quot;700&quot;,&quot;900&quot;,&quot;1100&quot;,&quot;1300&quot;,&quot;7800&quot;,&quot;11000&quot;,&quot;909300&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;攻击力倍率&quot;,&quot;values&quot;:[&quot;0.9&quot;,&quot;1&quot;,&quot;1.225&quot;,&quot;1.825&quot;,&quot;2.2&quot;,&quot;2.55&quot;,&quot;2.85&quot;,&quot;3.1&quot;,&quot;9.6&quot;,&quot;11&quot;,&quot;911.09998&quot;],&quot;slopes&quot;:[&quot;0.001&quot;,&quot;0.00225&quot;,&quot;0.002&quot;,&quot;0.001875&quot;,&quot;0.00175&quot;,&quot;0.0015&quot;,&quot;0.00125&quot;,&quot;0.001&quot;,&quot;0.0004375&quot;,&quot;约 0.001002&quot;]}],&quot;initialEnd&quot;:9}"><table><thead><tr id="line-167"><th class="numeric">攻击力区间</th><th class="numeric">攻击力倍率区间</th><th class="numeric">系数（每点攻击力收益）</th></tr></thead><tbody><tr id="line-169"><td class="numeric">0～100</td><td class="numeric">0.9～1</td><td class="numeric">0.001</td></tr><tr id="line-170"><td class="numeric">100～200</td><td class="numeric">1～1.225</td><td class="numeric">0.00225</td></tr><tr id="line-171"><td class="numeric">200～500</td><td class="numeric">1.225～1.825</td><td class="numeric">0.002</td></tr><tr id="line-172"><td class="numeric">500～700</td><td class="numeric">1.825～2.2</td><td class="numeric">0.001875</td></tr><tr id="line-173"><td class="numeric">700～900</td><td class="numeric">2.2～2.55</td><td class="numeric">0.00175</td></tr><tr id="line-174"><td class="numeric">900～1100</td><td class="numeric">2.55～2.85</td><td class="numeric">0.0015</td></tr><tr id="line-175"><td class="numeric">1100～1300</td><td class="numeric">2.85～3.1</td><td class="numeric">0.00125</td></tr><tr id="line-176"><td class="numeric">1300～7800</td><td class="numeric">3.1～9.6</td><td class="numeric">0.001</td></tr><tr id="line-177"><td class="numeric">7800～11000</td><td class="numeric">9.6～11</td><td class="numeric">0.0004375</td></tr><tr id="line-178"><td class="numeric">11000～909300</td><td class="numeric">11～911.09998</td><td class="numeric">约 0.001002</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-161"><code>攻击力倍率 <i>=</i> PLERP(攻击力 a)</code></pre>
+<p id="line-165">攻击力使用下文提到的<a href="#攻击力-a">攻击力 a</a>。</p>
+<p id="line-167">1300~7800间攻击力收益为0.001，7800后收益降低到约43%，11000后又变回约0.001了。</p>
+<pre tabindex="0" id="line-169"><code>1300~7800之间，公式简化为攻击力倍率 <i>=</i> 1.8 <i>+</i> 0.001 <i>×</i> a</code></pre>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;攻击力倍率&quot;,&quot;xLabel&quot;:&quot;攻击力&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;100&quot;,&quot;200&quot;,&quot;500&quot;,&quot;700&quot;,&quot;900&quot;,&quot;1100&quot;,&quot;1300&quot;,&quot;7800&quot;,&quot;11000&quot;,&quot;909300&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;攻击力倍率&quot;,&quot;values&quot;:[&quot;0.9&quot;,&quot;1&quot;,&quot;1.225&quot;,&quot;1.825&quot;,&quot;2.2&quot;,&quot;2.55&quot;,&quot;2.85&quot;,&quot;3.1&quot;,&quot;9.6&quot;,&quot;11&quot;,&quot;911.09998&quot;],&quot;slopes&quot;:[&quot;0.001&quot;,&quot;0.00225&quot;,&quot;0.002&quot;,&quot;0.001875&quot;,&quot;0.00175&quot;,&quot;0.0015&quot;,&quot;0.00125&quot;,&quot;0.001&quot;,&quot;0.0004375&quot;,&quot;约 0.001002&quot;]}],&quot;initialEnd&quot;:9}"><table><thead><tr id="line-171"><th class="numeric">攻击力区间</th><th class="numeric">攻击力倍率区间</th><th class="numeric">系数（每点攻击力收益）</th></tr></thead><tbody><tr id="line-173"><td class="numeric">0～100</td><td class="numeric">0.9～1</td><td class="numeric">0.001</td></tr><tr id="line-174"><td class="numeric">100～200</td><td class="numeric">1～1.225</td><td class="numeric">0.00225</td></tr><tr id="line-175"><td class="numeric">200～500</td><td class="numeric">1.225～1.825</td><td class="numeric">0.002</td></tr><tr id="line-176"><td class="numeric">500～700</td><td class="numeric">1.825～2.2</td><td class="numeric">0.001875</td></tr><tr id="line-177"><td class="numeric">700～900</td><td class="numeric">2.2～2.55</td><td class="numeric">0.00175</td></tr><tr id="line-178"><td class="numeric">900～1100</td><td class="numeric">2.55～2.85</td><td class="numeric">0.0015</td></tr><tr id="line-179"><td class="numeric">1100～1300</td><td class="numeric">2.85～3.1</td><td class="numeric">0.00125</td></tr><tr id="line-180"><td class="numeric">1300～7800</td><td class="numeric">3.1～9.6</td><td class="numeric">0.001</td></tr><tr id="line-181"><td class="numeric">7800～11000</td><td class="numeric">9.6～11</td><td class="numeric">0.0004375</td></tr><tr id="line-182"><td class="numeric">11000～909300</td><td class="numeric">11～911.09998</td><td class="numeric">约 0.001002</td></tr></tbody></table></div>
 <h5 id="守护灵攻击力倍率">守护灵攻击力倍率</h5>
-<pre tabindex="0" id="line-182"><code>攻击力倍率 <i>=</i> PLERP(守护灵基础攻击力 <i>+</i> (守护灵等级 <i>−</i> 1) <i>+</i> 楔柱成长加成)</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;攻击力倍率&quot;,&quot;xLabel&quot;:&quot;守护灵攻击力&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;75&quot;,&quot;95&quot;,&quot;110&quot;,&quot;135&quot;,&quot;145&quot;,&quot;230&quot;,&quot;250&quot;,&quot;300&quot;,&quot;320&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;攻击力倍率&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;0.72&quot;,&quot;1.35&quot;,&quot;1.5&quot;,&quot;2.55&quot;,&quot;3.4&quot;,&quot;4.55&quot;,&quot;5.5&quot;,&quot;6.5&quot;,&quot;6.8&quot;]}]}"><table><thead><tr id="line-186"><th>守护灵攻击力</th><th class="numeric">0</th><th class="numeric">75</th><th class="numeric">95</th><th class="numeric">110</th><th class="numeric">135</th><th class="numeric">145</th><th class="numeric">230</th><th class="numeric">250</th><th class="numeric">300</th><th class="numeric">320</th></tr></thead><tbody><tr id="line-188"><td>攻击力倍率</td><td class="numeric">0</td><td class="numeric">0.72</td><td class="numeric">1.35</td><td class="numeric">1.5</td><td class="numeric">2.55</td><td class="numeric">3.4</td><td class="numeric">4.55</td><td class="numeric">5.5</td><td class="numeric">6.5</td><td class="numeric">6.8</td></tr></tbody></table></div>
-<p id="line-190">后面的<a href="#攻防差修正-g">攻防差修正 g</a> 仍然取攻击力 a 而不使用守护灵攻击力计算。</p>
-<p id="line-192"><span class="term">守护灵基础攻击力</span>由守护灵种类决定，范围为 74～82。</p>
-<pre tabindex="0" id="line-194"><code>楔柱成长加成 <i>=</i> 向下取整(PLERP(各周目累计楔柱破坏数))，上限 200 点。</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;楔柱成长加成&quot;,&quot;xLabel&quot;:&quot;楔柱破坏数&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;3&quot;,&quot;6&quot;,&quot;10&quot;,&quot;30&quot;,&quot;90&quot;,&quot;120&quot;,&quot;150&quot;,&quot;200&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;楔柱成长加成&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;12&quot;,&quot;21&quot;,&quot;29&quot;,&quot;59&quot;,&quot;104&quot;,&quot;125&quot;,&quot;150&quot;,&quot;200&quot;]}]}"><table><thead><tr id="line-196"><th>楔柱破坏数</th><th class="numeric">0</th><th class="numeric">3</th><th class="numeric">6</th><th class="numeric">10</th><th class="numeric">30</th><th class="numeric">90</th><th class="numeric">120</th><th class="numeric">150</th><th class="numeric">200</th></tr></thead><tbody><tr id="line-198"><td>楔柱成长加成</td><td class="numeric">0</td><td class="numeric">12</td><td class="numeric">21</td><td class="numeric">29</td><td class="numeric">59</td><td class="numeric">104</td><td class="numeric">125</td><td class="numeric">150</td><td class="numeric">200</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-186"><code>攻击力倍率 <i>=</i> PLERP(守护灵基础攻击力 <i>+</i> (守护灵等级 <i>−</i> 1) <i>+</i> 楔柱成长加成)</code></pre>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;攻击力倍率&quot;,&quot;xLabel&quot;:&quot;守护灵攻击力&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;75&quot;,&quot;95&quot;,&quot;110&quot;,&quot;135&quot;,&quot;145&quot;,&quot;230&quot;,&quot;250&quot;,&quot;300&quot;,&quot;320&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;攻击力倍率&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;0.72&quot;,&quot;1.35&quot;,&quot;1.5&quot;,&quot;2.55&quot;,&quot;3.4&quot;,&quot;4.55&quot;,&quot;5.5&quot;,&quot;6.5&quot;,&quot;6.8&quot;]}]}"><table><thead><tr id="line-190"><th>守护灵攻击力</th><th class="numeric">0</th><th class="numeric">75</th><th class="numeric">95</th><th class="numeric">110</th><th class="numeric">135</th><th class="numeric">145</th><th class="numeric">230</th><th class="numeric">250</th><th class="numeric">300</th><th class="numeric">320</th></tr></thead><tbody><tr id="line-192"><td>攻击力倍率</td><td class="numeric">0</td><td class="numeric">0.72</td><td class="numeric">1.35</td><td class="numeric">1.5</td><td class="numeric">2.55</td><td class="numeric">3.4</td><td class="numeric">4.55</td><td class="numeric">5.5</td><td class="numeric">6.5</td><td class="numeric">6.8</td></tr></tbody></table></div>
+<p id="line-194">后面的<a href="#攻防差修正-g">攻防差修正 g</a> 仍然取攻击力 a 而不使用守护灵攻击力计算。</p>
+<p id="line-196"><span class="term">守护灵基础攻击力</span>由守护灵种类决定，范围为 74～82。</p>
+<pre tabindex="0" id="line-198"><code>楔柱成长加成 <i>=</i> 向下取整(PLERP(各周目累计楔柱破坏数))，上限 200 点。</code></pre>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;楔柱成长加成&quot;,&quot;xLabel&quot;:&quot;楔柱破坏数&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;3&quot;,&quot;6&quot;,&quot;10&quot;,&quot;30&quot;,&quot;90&quot;,&quot;120&quot;,&quot;150&quot;,&quot;200&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;楔柱成长加成&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;12&quot;,&quot;21&quot;,&quot;29&quot;,&quot;59&quot;,&quot;104&quot;,&quot;125&quot;,&quot;150&quot;,&quot;200&quot;]}]}"><table><thead><tr id="line-200"><th>楔柱破坏数</th><th class="numeric">0</th><th class="numeric">3</th><th class="numeric">6</th><th class="numeric">10</th><th class="numeric">30</th><th class="numeric">90</th><th class="numeric">120</th><th class="numeric">150</th><th class="numeric">200</th></tr></thead><tbody><tr id="line-202"><td>楔柱成长加成</td><td class="numeric">0</td><td class="numeric">12</td><td class="numeric">21</td><td class="numeric">29</td><td class="numeric">59</td><td class="numeric">104</td><td class="numeric">125</td><td class="numeric">150</td><td class="numeric">200</td></tr></tbody></table></div>
 <h3 id="攻防差修正-g">攻防差修正 g</h3>
-<pre tabindex="0" id="line-202"><code>g <i>=</i> sign(攻击力 a <i>−</i> 敌人有效防御力 d) <i>×</i> 分段修正(|a <i>−</i> d|, 首段上限 h)
+<pre tabindex="0" id="line-206"><code>g <i>=</i> sign(攻击力 a <i>−</i> 敌人有效防御力 d) <i>×</i> 分段修正(|a <i>−</i> d|, 首段上限 h)
 
 分段修正(剩余差值 |a <i>−</i> d|, 本段上限 h) <i>=</i> 0                                                        当 |a <i>−</i> d| &lt; 1
                                      <i>=</i> |a <i>−</i> d|                                                    当 1 ≤ |a <i>−</i> d| ≤ h
                                      <i>=</i> h <i>+</i> 分段修正((|a <i>−</i> d| <i>−</i> h) <i>×</i> 保留率 q, 0.05 <i>×</i> 初始伤害 V₀)  当 |a <i>−</i> d| ≥ 1 且 |a <i>−</i> d| &gt; h</code></pre>
-<p id="line-210">攻防差修正 g 在<code class="expression">（攻击力 <i>−</i> 防御力）</code>的基础上进行分段衰减，初始伤害 V₀ 越高，衰减开始得越晚。</p>
-<p id="line-212">攻防差在初始伤害 V₀ 的 −5%～10% 范围内时，直接使用攻防差。超出该范围后，差距越大，每点攻防差的收益越低。每段剩余差值不足 1 时舍弃。</p>
-<p id="line-214"><code class="expression">sign(a <i>−</i> d)</code> 在攻击高于、等于、低于防御时分别取 +1、0、−1。</p>
-<div class="table-wrap" tabindex="0"><table><thead><tr id="line-216"><th>条件</th><th class="numeric">首段上限 h</th><th class="numeric">后续每段上限</th><th class="numeric">剩余差值保留率 q</th></tr></thead><tbody><tr id="line-218"><td>攻击高于防御</td><td class="numeric"><code class="expression">10% <i>×</i> V₀</code></td><td class="numeric"><code class="expression">5% <i>×</i> V₀</code></td><td class="numeric">80%</td></tr><tr id="line-219"><td>攻击低于或等于防御</td><td class="numeric"><code class="expression">5% <i>×</i> V₀</code></td><td class="numeric"><code class="expression">5% <i>×</i> V₀</code></td><td class="numeric">70%</td></tr></tbody></table></div>
+<p id="line-214">攻防差修正 g 在<code class="expression">（攻击力 <i>−</i> 防御力）</code>的基础上进行分段衰减，初始伤害 V₀ 越高，衰减开始得越晚。</p>
+<p id="line-216">攻防差在初始伤害 V₀ 的 −5%～10% 范围内时，直接使用攻防差。超出该范围后，差距越大，每点攻防差的收益越低。每段剩余差值不足 1 时舍弃。</p>
+<p id="line-218"><code class="expression">sign(a <i>−</i> d)</code> 在攻击高于、等于、低于防御时分别取 +1、0、−1。</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr id="line-220"><th>条件</th><th class="numeric">首段上限 h</th><th class="numeric">后续每段上限</th><th class="numeric">剩余差值保留率 q</th></tr></thead><tbody><tr id="line-222"><td>攻击高于防御</td><td class="numeric"><code class="expression">10% <i>×</i> V₀</code></td><td class="numeric"><code class="expression">5% <i>×</i> V₀</code></td><td class="numeric">80%</td></tr><tr id="line-223"><td>攻击低于或等于防御</td><td class="numeric"><code class="expression">5% <i>×</i> V₀</code></td><td class="numeric"><code class="expression">5% <i>×</i> V₀</code></td><td class="numeric">70%</td></tr></tbody></table></div>
 <h4 id="攻击力-a">攻击力 a</h4>
-<pre tabindex="0" id="line-223"><code>攻击力 a <i>=</i> 向下取整(基础攻击力 <i>×</i> 转变燎原修正) <i>+</i> 宿心解放修正</code></pre>
-<p id="line-227"><span class="term">转变燎原(薙刀镰)修正</span>：<code class="expression">1.05 <i>+</i> 0.05 <i>×</i> 转变燎原层数</code>。0层时无修正。对直接攻击的守护灵技（如雷爪踢）也有效，此判定为特殊判定，和近战判定、本体判定都不同。</p>
-<p id="line-229"><span class="term">宿心解放修正</span>：<code class="expression">向下取整(爱用度 <i>×</i> 向下取整(爱用度 <i>÷</i> 300))</code>。</p>
+<pre tabindex="0" id="line-227"><code>攻击力 a <i>=</i> 向下取整(基础攻击力 <i>×</i> 转变燎原修正) <i>+</i> 宿心解放修正</code></pre>
+<p id="line-231"><span class="term">转变燎原(薙刀镰)修正</span>：<code class="expression">1.05 <i>+</i> 0.05 <i>×</i> 转变燎原层数</code>。0层时无修正。对直接攻击的守护灵技（如雷爪踢）也有效，此判定为特殊判定，和近战判定、本体判定都不同。</p>
+<p id="line-233"><span class="term">宿心解放修正</span>：<code class="expression">向下取整(爱用度 <i>×</i> 向下取整(爱用度 <i>÷</i> 300))</code>。</p>
 <h5 id="基础攻击力">基础攻击力</h5>
-<p id="line-233">投射物系数见<a href="projectiles.html">投射物系数表</a>。</p>
-<div class="table-wrap" tabindex="0"><table><thead><tr id="line-235"><th>命中来源</th><th>基础攻击力</th></tr></thead><tbody><tr id="line-237"><td>忍术投射物</td><td><code class="expression">向下取整(主手级别补正 <i>×</i> 投射物系数)</code></td></tr><tr id="line-238"><td>近战忍术(土遁、猫猫变身)、部分道具、守护灵技</td><td>主手级别补正</td></tr><tr id="line-239"><td>阴阳术</td><td><code class="expression">向下取整(向下取整((主手级别补正 <i>+</i> 魂核级别补正) <i>÷</i> 2) <i>×</i> 投射物系数)</code></td></tr><tr id="line-240"><td>使役符</td><td><code class="expression">向下取整((主手级别补正 <i>+</i> 魂核级别补正) <i>÷</i> 2)</code></td></tr><tr id="line-241"><td>徒手攻击(含武技中的徒手部分如踢击)</td><td><code class="expression">徒手级别补正 <i>+</i> 人物攻击力加值</code></td></tr><tr id="line-242"><td>远程武器攻击</td><td>远程攻击力</td></tr><tr id="line-243"><td>近战武器攻击(含使用近战武器的投掷)</td><td>近距离攻击力</td></tr></tbody></table></div>
+<p id="line-237">投射物系数见<a href="projectiles.html">投射物系数表</a>。</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr id="line-239"><th>命中来源</th><th>基础攻击力</th></tr></thead><tbody><tr id="line-241"><td>忍术投射物</td><td><code class="expression">向下取整(主手级别补正 <i>×</i> 投射物系数)</code></td></tr><tr id="line-242"><td>近战忍术(土遁、猫猫变身)、部分道具、守护灵技</td><td>主手级别补正</td></tr><tr id="line-243"><td>阴阳术</td><td><code class="expression">向下取整(向下取整((主手级别补正 <i>+</i> 魂核级别补正) <i>÷</i> 2) <i>×</i> 投射物系数)</code></td></tr><tr id="line-244"><td>使役符</td><td><code class="expression">向下取整((主手级别补正 <i>+</i> 魂核级别补正) <i>÷</i> 2)</code></td></tr><tr id="line-245"><td>徒手攻击(含武技中的徒手部分如踢击)</td><td><code class="expression">徒手级别补正 <i>+</i> 人物攻击力加值</code></td></tr><tr id="line-246"><td>远程武器攻击</td><td>远程攻击力</td></tr><tr id="line-247"><td>近战武器攻击(含使用近战武器的投掷)</td><td>近距离攻击力</td></tr></tbody></table></div>
 <h5 id="主手魂核徒手级别补正">主手/魂核/徒手级别补正</h5>
-<pre tabindex="0" id="line-247"><code>级别补正 <i>=</i> 等级贡献(等级 n) <i>+</i> 向上取整(3.5 <i>×</i> 加值 p) <i>×</i> 10
+<pre tabindex="0" id="line-251"><code>级别补正 <i>=</i> 等级贡献(等级 n) <i>+</i> 向上取整(3.5 <i>×</i> 加值 p) <i>×</i> 10
 
 等级贡献(n) <i>=</i> 0              （n <i>=</i> 0）
             <i>=</i> 65 <i>+</i> 8 <i>×</i> n     （1～82）
             <i>=</i> 190 <i>+</i> 7 <i>×</i> n    （83～151）
             <i>=</i> 492 <i>+</i> 5 <i>×</i> n    （152～210）</code></pre>
-<p id="line-256"><span class="term">主手级别补正</span>：装备近战武器时，n 和 p 分别取该武器的有效等级和加值。未装备时，取徒手级别补正。</p>
-<p id="line-258"><span class="term">魂核级别补正</span>：n 取魂核等级加稀有度补正（+0/+1/+2/+3/+4/+9），p 取魂核加值。</p>
-<p id="line-260"><span class="term">徒手级别补正</span>：n 和 p 分别取当前角色曾获得的近战武器中的最高等级和最高加值。</p>
+<p id="line-260"><span class="term">主手级别补正</span>：装备近战武器时，n 和 p 分别取该武器的有效等级和加值。未装备时，取徒手级别补正。</p>
+<p id="line-262"><span class="term">魂核级别补正</span>：n 取魂核等级加稀有度补正（+0/+1/+2/+3/+4/+9），p 取魂核加值。</p>
+<p id="line-264"><span class="term">徒手级别补正</span>：n 和 p 分别取当前角色曾获得的近战武器中的最高等级和最高加值。</p>
 <h5 id="近距离远程攻击力面板欺诈">近距离/远程攻击力面板欺诈</h5>
-<p id="line-264">大部分武器的面板攻击力没有任何参考价值，不参与实际伤害计算。</p>
-<pre tabindex="0" id="line-266"><code>近距离/远程攻击力 <i>=</i> 武器基础值 <i>+</i> 向下取整((武器等级贡献 <i>+</i> 强化贡献) <i>×</i> 成长系数)
+<p id="line-268">大部分武器的面板攻击力没有任何参考价值，不参与实际伤害计算。</p>
+<pre tabindex="0" id="line-270"><code>近距离/远程攻击力 <i>=</i> 武器基础值 <i>+</i> 向下取整((武器等级贡献 <i>+</i> 强化贡献) <i>×</i> 成长系数)
                   <i>+</i> 能力反映 <i>+</i> 守护灵攻击力 <i>+</i> 魂核攻击力 <i>+</i> 其他攻击力加成</code></pre>
-<p id="line-271"><span class="term">成长系数</span>：伤害计算时固定使用0.7，面板攻击力使用面板系数，将两个系数分别带入攻击力公式算出的就是实际攻击力和面板攻击力。</p>
-<p id="line-272">武器基础值 :  仍然分实际和面板，幸运的是神器/神宝武器的面板/实际武器基础值完全相同，只有低稀有度才会有差异，考虑到实用价值，这里不给出此项数据。</p>
-<p id="line-274">可以根据面板攻击力、等级、加值、稀有度、爱用度、面板系数、实际系数，推算出实际攻击力，而不必一项一项重新加。</p>
-<pre tabindex="0" id="line-276"><code>实际攻击力 <i>=</i> 面板攻击力 
+<p id="line-275"><span class="term">成长系数</span>：伤害计算时固定使用0.7，面板攻击力使用面板系数，将两个系数分别带入攻击力公式算出的就是实际攻击力和面板攻击力。</p>
+<p id="line-276">武器基础值 :  仍然分实际和面板，幸运的是神器/神宝武器的面板/实际武器基础值完全相同，只有低稀有度才会有差异，考虑到实用价值，这里不给出此项数据。</p>
+<p id="line-278">可以根据面板攻击力、等级、加值、稀有度、爱用度、面板系数、实际系数，推算出实际攻击力，而不必一项一项重新加。</p>
+<pre tabindex="0" id="line-280"><code>实际攻击力 <i>=</i> 面板攻击力 
            <i>+</i> (实际武器基础值 - 面板武器基础值)
            <i>+</i> 向下取整((实际武器等级贡献 <i>+</i> 强化贡献) <i>×</i> 0.7)
            <i>−</i> 向下取整((面板武器等级贡献 <i>+</i> 强化贡献) <i>×</i> 面板系数)</code></pre>
-<p id="line-282">其中机关棍和手甲的实际武器等级贡献与面板武器等级贡献不同。</p>
-<pre tabindex="0" id="line-283"><code>神器/神宝的(实际武器基础值 - 面板武器基础值) <i>=</i> 0</code></pre>
-<div class="table-wrap" tabindex="0"><table><thead><tr id="line-285"><th>武器</th><th class="numeric">面板系数</th><th class="numeric">实际系数</th></tr></thead><tbody><tr id="line-287"><td>刀</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-288"><td>双刀</td><td class="numeric">0.528</td><td class="numeric">0.700</td></tr><tr id="line-289"><td>枪</td><td class="numeric">0.742</td><td class="numeric">0.700</td></tr><tr id="line-290"><td>斧</td><td class="numeric">1.120</td><td class="numeric">0.700</td></tr><tr id="line-291"><td>大太刀</td><td class="numeric">0.850</td><td class="numeric">0.700</td></tr><tr id="line-292"><td>薙刀镰（上段）</td><td class="numeric">1.135</td><td class="numeric">0.700</td></tr><tr id="line-293"><td>薙刀镰（中段）</td><td class="numeric">0.690</td><td class="numeric">0.700</td></tr><tr id="line-294"><td>薙刀镰（下段）</td><td class="numeric">0.580</td><td class="numeric">0.700</td></tr><tr id="line-295"><td>手甲</td><td class="numeric">0.588</td><td class="numeric">0.700</td></tr><tr id="line-296"><td>盾矛</td><td class="numeric">0.588（神器、神宝为 0.675）</td><td class="numeric">0.700</td></tr><tr id="line-297"><td>忍刀</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-298"><td>忍双刀</td><td class="numeric">0.500</td><td class="numeric">0.700</td></tr><tr id="line-299"><td>锁镰</td><td class="numeric">0.630</td><td class="numeric">0.700</td></tr><tr id="line-300"><td>旋棍</td><td class="numeric">0.795</td><td class="numeric">0.700</td></tr><tr id="line-301"><td>手斧</td><td class="numeric">0.553</td><td class="numeric">0.700</td></tr><tr id="line-302"><td>机关棍</td><td class="numeric">0.714</td><td class="numeric">0.700</td></tr><tr id="line-303"><td>手甲钩</td><td class="numeric">0.675</td><td class="numeric">0.700</td></tr><tr id="line-304"><td>忍盾矛</td><td class="numeric">0.588</td><td class="numeric">0.700</td></tr><tr id="line-305"><td>弓</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-306"><td>火枪</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-307"><td>大炮</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr></tbody></table></div>
-<p id="line-309"><span class="term">武器等级贡献</span></p>
-<pre tabindex="0" id="line-311"><code>n <i>=</i> min(210, 有效武器等级 <i>+</i> 稀有度补正 <i>+</i> 爱用度补正)
+<p id="line-286">其中机关棍和手甲的实际武器等级贡献与面板武器等级贡献不同。</p>
+<pre tabindex="0" id="line-287"><code>神器/神宝的(实际武器基础值 - 面板武器基础值) <i>=</i> 0</code></pre>
+<div class="table-wrap" tabindex="0"><table><thead><tr id="line-289"><th>武器</th><th class="numeric">面板系数</th><th class="numeric">实际系数</th></tr></thead><tbody><tr id="line-291"><td>刀</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-292"><td>双刀</td><td class="numeric">0.528</td><td class="numeric">0.700</td></tr><tr id="line-293"><td>枪</td><td class="numeric">0.742</td><td class="numeric">0.700</td></tr><tr id="line-294"><td>斧</td><td class="numeric">1.120</td><td class="numeric">0.700</td></tr><tr id="line-295"><td>大太刀</td><td class="numeric">0.850</td><td class="numeric">0.700</td></tr><tr id="line-296"><td>薙刀镰（上段）</td><td class="numeric">1.135</td><td class="numeric">0.700</td></tr><tr id="line-297"><td>薙刀镰（中段）</td><td class="numeric">0.690</td><td class="numeric">0.700</td></tr><tr id="line-298"><td>薙刀镰（下段）</td><td class="numeric">0.580</td><td class="numeric">0.700</td></tr><tr id="line-299"><td>手甲</td><td class="numeric">0.588</td><td class="numeric">0.700</td></tr><tr id="line-300"><td>盾矛</td><td class="numeric">0.588（神器、神宝为 0.675）</td><td class="numeric">0.700</td></tr><tr id="line-301"><td>忍刀</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-302"><td>忍双刀</td><td class="numeric">0.500</td><td class="numeric">0.700</td></tr><tr id="line-303"><td>锁镰</td><td class="numeric">0.630</td><td class="numeric">0.700</td></tr><tr id="line-304"><td>旋棍</td><td class="numeric">0.795</td><td class="numeric">0.700</td></tr><tr id="line-305"><td>手斧</td><td class="numeric">0.553</td><td class="numeric">0.700</td></tr><tr id="line-306"><td>机关棍</td><td class="numeric">0.714</td><td class="numeric">0.700</td></tr><tr id="line-307"><td>手甲钩</td><td class="numeric">0.675</td><td class="numeric">0.700</td></tr><tr id="line-308"><td>忍盾矛</td><td class="numeric">0.588</td><td class="numeric">0.700</td></tr><tr id="line-309"><td>弓</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-310"><td>火枪</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr><tr id="line-311"><td>大炮</td><td class="numeric">0.700</td><td class="numeric">0.700</td></tr></tbody></table></div>
+<p id="line-313"><span class="term">武器等级贡献</span></p>
+<pre tabindex="0" id="line-315"><code>n <i>=</i> min(210, 有效武器等级 <i>+</i> 稀有度补正 <i>+</i> 爱用度补正)
 武器等级贡献 <i>=</i> PLERP(n)</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;武器等级贡献&quot;,&quot;xLabel&quot;:&quot;n&quot;,&quot;x&quot;:[&quot;1&quot;,&quot;51&quot;,&quot;151&quot;,&quot;210&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;武器等级贡献&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;400&quot;,&quot;1100&quot;,&quot;1395&quot;]}]}"><table><thead><tr id="line-316"><th>n</th><th class="numeric">1</th><th class="numeric">51</th><th class="numeric">151</th><th class="numeric">210</th></tr></thead><tbody><tr id="line-318"><td>武器等级贡献</td><td class="numeric">0</td><td class="numeric">400</td><td class="numeric">1100</td><td class="numeric">1395</td></tr></tbody></table></div>
-<p id="line-320">机关棍和手甲的面板武器等级贡献为 <code class="expression">5 <i>×</i> (n <i>−</i> 1)</code>，实际武器等级贡献仍按上表计算。其他武器的面板和实际武器等级贡献均按上表计算。</p>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;武器等级贡献&quot;,&quot;xLabel&quot;:&quot;n&quot;,&quot;x&quot;:[&quot;1&quot;,&quot;51&quot;,&quot;151&quot;,&quot;210&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;武器等级贡献&quot;,&quot;values&quot;:[&quot;0&quot;,&quot;400&quot;,&quot;1100&quot;,&quot;1395&quot;]}]}"><table><thead><tr id="line-320"><th>n</th><th class="numeric">1</th><th class="numeric">51</th><th class="numeric">151</th><th class="numeric">210</th></tr></thead><tbody><tr id="line-322"><td>武器等级贡献</td><td class="numeric">0</td><td class="numeric">400</td><td class="numeric">1100</td><td class="numeric">1395</td></tr></tbody></table></div>
+<p id="line-324">机关棍和手甲的面板武器等级贡献为 <code class="expression">5 <i>×</i> (n <i>−</i> 1)</code>，实际武器等级贡献仍按上表计算。其他武器的面板和实际武器等级贡献均按上表计算。</p>
 <ul>
-<li id="line-322">稀有度从粗物到神宝，补正依次为 0、1、2、3、4、9。
+<li id="line-326">稀有度从粗物到神宝，补正依次为 0、1、2、3、4、9。
 </li>
-<li id="line-323">爱用度达到 0、300、550、750、900、999 时，补正依次为 0、1、2、5、7、10，取已达到的最高档。特例：大名器爱用度750时候补正为4而不是5。
+<li id="line-327">爱用度达到 0、300、550、750、900、999 时，补正依次为 0、1、2、5、7、10，取已达到的最高档。特例：大名器爱用度750时候补正为4而不是5。
 </li>
 </ul>
-<p id="line-325"><span class="term">强化贡献</span></p>
-<pre tabindex="0" id="line-327"><code>强化贡献 <i>=</i> 50 <i>×</i> (加值 <i>+</i> 神宝补正)</code></pre>
-<p id="line-331">神宝补正为 3，神器及以下为 0。</p>
-<p id="line-333">例如，187 级、＋40、爱用度 999 的神器妖雷盾矛（忍盾矛），面板攻击力为 2915，武器基础值为 149。</p>
-<pre tabindex="0" id="line-335"><code>n <i>=</i> 187 <i>+</i> 4 <i>+</i> 10 <i>=</i> 201
+<p id="line-329"><span class="term">强化贡献</span></p>
+<pre tabindex="0" id="line-331"><code>强化贡献 <i>=</i> 50 <i>×</i> (加值 <i>+</i> 神宝补正)</code></pre>
+<p id="line-335">神宝补正为 3，神器及以下为 0。</p>
+<p id="line-337">例如，187 级、＋40、爱用度 999 的神器妖雷盾矛（忍盾矛），面板攻击力为 2915，武器基础值为 149。</p>
+<pre tabindex="0" id="line-339"><code>n <i>=</i> 187 <i>+</i> 4 <i>+</i> 10 <i>=</i> 201
 武器等级贡献 <i>=</i> 1100 <i>+</i> 5 <i>×</i> (201 <i>−</i> 151) <i>=</i> 1350
 强化贡献 <i>=</i> 50 <i>×</i> 40 <i>=</i> 2000
 
@@ -206,192 +209,192 @@
                      <i>−</i> 向下取整((1350 <i>+</i> 2000) <i>×</i> 0.588)
                <i>=</i> 2915 <i>+</i> 2345 <i>−</i> 1969 <i>=</i> 3291</code></pre>
 <h2 id="被动增伤-a">被动增伤 A</h2>
-<pre tabindex="0" id="line-347"><code>A <i>=</i> min(A区增伤上限, 1 <i>+</i> SUM(XX伤害词条, 伤害反映, 奥义, 琢技增伤, 其它增伤))</code></pre>
-<p id="line-351">本章节只有增伤且都是加算，用增伤百分比表示。</p>
+<pre tabindex="0" id="line-351"><code>A <i>=</i> min(A区增伤上限, 1 <i>+</i> SUM(XX伤害词条, 伤害反映, 奥义, 琢技增伤, 其它增伤))</code></pre>
+<p id="line-355">本章节只有增伤且都是加算，用增伤百分比表示。</p>
 <h3 id="a区增伤上限">A区增伤上限</h3>
-<p id="line-355">仅在应用等级调整、扮演稀人或常世同行时生效。</p>
-<pre tabindex="0" id="line-357"><code>A区增伤上限 <i>=</i> PLERP(有效等级)</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;A区增伤上限&quot;,&quot;xLabel&quot;:&quot;有效等级&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;50&quot;,&quot;100&quot;,&quot;200&quot;,&quot;300&quot;,&quot;400&quot;,&quot;500&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;A区增伤上限&quot;,&quot;values&quot;:[&quot;1.1000&quot;,&quot;1.2133&quot;,&quot;1.4266&quot;,&quot;1.8533&quot;,&quot;2.2800&quot;,&quot;2.7066&quot;,&quot;3.5000&quot;]}]}"><table><thead><tr id="line-361"><th>有效等级</th><th class="numeric">0</th><th class="numeric">50</th><th class="numeric">100</th><th class="numeric">200</th><th class="numeric">300</th><th class="numeric">400</th><th class="numeric">500</th></tr></thead><tbody><tr id="line-363"><td>A区增伤上限</td><td class="numeric">1.1000</td><td class="numeric">1.2133</td><td class="numeric">1.4266</td><td class="numeric">1.8533</td><td class="numeric">2.2800</td><td class="numeric">2.7066</td><td class="numeric">3.5000</td></tr></tbody></table></div>
+<p id="line-359">仅在应用等级调整、扮演稀人或常世同行时生效。</p>
+<pre tabindex="0" id="line-361"><code>A区增伤上限 <i>=</i> PLERP(有效等级)</code></pre>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;A区增伤上限&quot;,&quot;xLabel&quot;:&quot;有效等级&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;50&quot;,&quot;100&quot;,&quot;200&quot;,&quot;300&quot;,&quot;400&quot;,&quot;500&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;A区增伤上限&quot;,&quot;values&quot;:[&quot;1.1000&quot;,&quot;1.2133&quot;,&quot;1.4266&quot;,&quot;1.8533&quot;,&quot;2.2800&quot;,&quot;2.7066&quot;,&quot;3.5000&quot;]}]}"><table><thead><tr id="line-365"><th>有效等级</th><th class="numeric">0</th><th class="numeric">50</th><th class="numeric">100</th><th class="numeric">200</th><th class="numeric">300</th><th class="numeric">400</th><th class="numeric">500</th></tr></thead><tbody><tr id="line-367"><td>A区增伤上限</td><td class="numeric">1.1000</td><td class="numeric">1.2133</td><td class="numeric">1.4266</td><td class="numeric">1.8533</td><td class="numeric">2.2800</td><td class="numeric">2.7066</td><td class="numeric">3.5000</td></tr></tbody></table></div>
 <h3 id="xx伤害词条">XX伤害词条</h3>
 <ul>
-<li id="line-367">近距离攻击伤害
+<li id="line-371">近距离攻击伤害
 </li>
-<li id="line-368">近距离攻击伤害（常世内）
+<li id="line-372">近距离攻击伤害（常世内）
 </li>
-<li id="line-369">近距离攻击伤害（刀/无伤/绝境/异常状态中/地狱）（要求本体判定）
+<li id="line-373">近距离攻击伤害（刀/无伤/绝境/异常状态中/地狱）（要求本体判定）
 </li>
-<li id="line-370">空手攻击伤害
+<li id="line-374">空手攻击伤害
 </li>
-<li id="line-371">对无伤敌人造成的近距离伤害
+<li id="line-375">对无伤敌人造成的近距离伤害
 </li>
-<li id="line-372">对精力耗尽/攻击中敌人的近距离伤害（要求本体判定）
+<li id="line-376">对精力耗尽/攻击中敌人的近距离伤害（要求本体判定）
 </li>
-<li id="line-373">对处于负面效果敌人的近距离伤害（要求本体判定）
+<li id="line-377">对处于负面效果敌人的近距离伤害（要求本体判定）
 </li>
-<li id="line-374">对处于微弱狱光/毒/麻痹/火/水/雷/风状态敌人的近距离伤害（要求本体判定）
+<li id="line-378">对处于微弱狱光/毒/麻痹/火/水/雷/风状态敌人的近距离伤害（要求本体判定）
 </li>
-<li id="line-375">对处于异常状态敌人的近距离攻击伤害（要求本体判定）
+<li id="line-379">对处于异常状态敌人的近距离攻击伤害（要求本体判定）
 </li>
-<li id="line-376">上/中/下段架式攻击伤害
+<li id="line-380">上/中/下段架式攻击伤害
 </li>
-<li id="line-377">强/速/蓄力/空中/背后攻击伤害
+<li id="line-381">强/速/蓄力/空中/背后攻击伤害
 </li>
-<li id="line-378">刺击伤害、追击和近身刺击伤害、暗杀伤害
+<li id="line-382">刺击伤害、追击和近身刺击伤害、暗杀伤害
 </li>
-<li id="line-379">武技伤害
+<li id="line-383">武技伤害
 </li>
-<li id="line-380">上/中/下段武技伤害
+<li id="line-384">上/中/下段武技伤害
 </li>
-<li id="line-381">普通/变化武技伤害
+<li id="line-385">普通/变化武技伤害
 </li>
-<li id="line-382">收刀状态下施展的武技伤害、指定武技伤害、冬月伤害
+<li id="line-386">收刀状态下施展的武技伤害、指定武技伤害、冬月伤害
 </li>
-<li id="line-383">地狱武器伤害
+<li id="line-387">地狱武器伤害
 </li>
-<li id="line-384">武技伤害（非地狱武技）
+<li id="line-388">武技伤害（非地狱武技）
 </li>
-<li id="line-385">非地狱武器近距离伤害（非地狱武技）（要求本体判定）
+<li id="line-389">非地狱武器近距离伤害（非地狱武技）（要求本体判定）
 </li>
-<li id="line-386">远距离伤害、弓/火枪/大炮伤害
+<li id="line-390">远距离伤害、弓/火枪/大炮伤害
 </li>
-<li id="line-387">箭弹伤害（无伤）、箭弹命中弱点时伤害
+<li id="line-391">箭弹伤害（无伤）、箭弹命中弱点时伤害
 </li>
-<li id="line-388">对极近距离敌人的弓箭/火枪/大炮伤害
+<li id="line-392">对极近距离敌人的弓箭/火枪/大炮伤害
 </li>
-<li id="line-389">忍术/幻术/忍具术伤害、遁术的伤害
+<li id="line-393">忍术/幻术/忍具术伤害、遁术的伤害
 </li>
-<li id="line-390">xx(忍术)造成的伤害
+<li id="line-394">xx(忍术)造成的伤害
 </li>
-<li id="line-391">阴阳术伤害（思兼神4的同名效果不直接增加阴阳术伤害，只提高阴阳术力）
+<li id="line-395">阴阳术伤害（思兼神4的同名效果不直接增加阴阳术伤害，只提高阴阳术力）
 </li>
-<li id="line-392">阴阳术道具的伤害（无伤）
+<li id="line-396">阴阳术道具的伤害（无伤）
 </li>
-<li id="line-393">属性附武伤害（物理和属性均生效）
+<li id="line-397">属性附武伤害（物理和属性均生效）
 </li>
-<li id="line-394">属性攻击伤害
+<li id="line-398">属性攻击伤害
 </li>
-<li id="line-395">火/水/雷/风属性伤害
+<li id="line-399">火/水/雷/风属性伤害
 </li>
-<li id="line-396">火伤害（常世内）
+<li id="line-400">火伤害（常世内）
 </li>
-<li id="line-397">武器造成的火/水/雷/风属性伤害
+<li id="line-401">武器造成的火/水/雷/风属性伤害
 </li>
-<li id="line-398">琢技攻击的属性伤害
+<li id="line-402">琢技攻击的属性伤害
 </li>
 </ul>
 <h3 id="伤害反映">伤害反映</h3>
 <ul>
-<li id="line-402">对伤害的反映/伤害反映/对攻击力的反映/攻击反映（体/心/刚/武/技/智/咒/敏捷/装备重量/爱用度/阴阳术术力/忍术威力/打倒敌人数/正面效果数/负面效果数/灵力/精华槽/幸运/毒抗性/弓伤害/火枪伤害/大炮伤害/不易被敌人发现/获得金钱增加率/精力恢复速度/敌人异常状态数）
+<li id="line-406">对伤害的反映/伤害反映/对攻击力的反映/攻击反映（体/心/刚/武/技/智/咒/敏捷/装备重量/爱用度/阴阳术术力/忍术威力/打倒敌人数/正面效果数/负面效果数/灵力/精华槽/幸运/毒抗性/弓伤害/火枪伤害/大炮伤害/不易被敌人发现/获得金钱增加率/精力恢复速度/敌人异常状态数）
 </li>
-<li id="line-403">对攻击力的反映（琢技威力）（要求本体判定）
+<li id="line-407">对攻击力的反映（琢技威力）（要求本体判定）
 </li>
-<li id="line-404">武技伤害反映（精力残量）（才智卓越5）
+<li id="line-408">武技伤害反映（精力残量）（才智卓越5）
 </li>
-<li id="line-405">幻术伤害（技）
+<li id="line-409">幻术伤害（技）
 </li>
-<li id="line-406">视敌方负面效果数影响术伤害（祸实之法）
+<li id="line-410">视敌方负面效果数影响术伤害（祸实之法）
 </li>
-<li id="line-407">视滞空时间增加忍术伤害（鸢忍之法）
+<li id="line-411">视滞空时间增加忍术伤害（鸢忍之法）
 </li>
-<li id="line-408">视无装备的部位数增加造成的伤害（无铠决死之法）
+<li id="line-412">视无装备的部位数增加造成的伤害（无铠决死之法）
 </li>
-<li id="line-409">视自动恢复体力累积次数使造成伤害增加（布袋尊7）
+<li id="line-413">视自动恢复体力累积次数使造成伤害增加（布袋尊7）
 </li>
 </ul>
-<p id="line-411"><span class="term">视敌方负面效果数影响术伤害</span>（祸实之法）：<code class="expression">负面效果数 <i>×</i> 4%</code>，上限 24%。</p>
-<p id="line-413"><span class="term">视滞空时间增加忍术伤害</span>（鸢忍之法）：按发射时的滞空时间计算，前 1.5 秒增伤从 0% 线性升至 15%，随后 1.5 秒线性升至 25%，3 秒封顶。</p>
-<p id="line-415"><span class="term">伤害反映（敌人异常状态数）</span>（南蛮画师忍者7，物理和属性）：1～7 种依次为 20%、28%、36%、42%、48%、54%、60%，7 种封顶。</p>
-<p id="line-417"><span class="term">视自动恢复体力累积次数使造成伤害增加</span>（布袋尊7，仅物理）：2～9 层依次为 11.6%、17.5%、23%、29%、35%、37%、39%、41%。</p>
-<p id="line-419">其它伤害反映词条：见<a href="ratings.html">D-A效果速查表</a>。</p>
+<p id="line-415"><span class="term">视敌方负面效果数影响术伤害</span>（祸实之法）：<code class="expression">负面效果数 <i>×</i> 4%</code>，上限 24%。</p>
+<p id="line-417"><span class="term">视滞空时间增加忍术伤害</span>（鸢忍之法）：按发射时的滞空时间计算，前 1.5 秒增伤从 0% 线性升至 15%，随后 1.5 秒线性升至 25%，3 秒封顶。</p>
+<p id="line-419"><span class="term">伤害反映（敌人异常状态数）</span>（南蛮画师忍者7，物理和属性）：1～7 种依次为 20%、28%、36%、42%、48%、54%、60%，7 种封顶。</p>
+<p id="line-421"><span class="term">视自动恢复体力累积次数使造成伤害增加</span>（布袋尊7，仅物理）：2～9 层依次为 11.6%、17.5%、23%、29%、35%、37%、39%、41%。</p>
+<p id="line-423">其它伤害反映词条：见<a href="ratings.html">D-A效果速查表</a>。</p>
 <h3 id="奥义">奥义</h3>
-<p id="line-425"><span class="term">杀人剑</span>：背击 +20%，徒手攻击部分除外。</p>
-<p id="line-426"><span class="term">背刺</span>：背击 +10%，徒手攻击部分除外。</p>
-<p id="line-427"><span class="term">全力一击、虎穴</span>：+50%。</p>
-<p id="line-428"><span class="term">突刺专心</span>：突刺 +20%。</p>
-<p id="line-429"><span class="term">纤月、流星、疾风怒涛</span>：+15%。</p>
-<p id="line-430"><span class="term">天舞刀</span>：每次命中+5%，最多10层。</p>
+<p id="line-429"><span class="term">杀人剑</span>：背击 +20%，徒手攻击部分除外。</p>
+<p id="line-430"><span class="term">背刺</span>：背击 +10%，徒手攻击部分除外。</p>
+<p id="line-431"><span class="term">全力一击、虎穴</span>：+50%。</p>
+<p id="line-432"><span class="term">突刺专心</span>：突刺 +20%。</p>
+<p id="line-433"><span class="term">纤月、流星、疾风怒涛</span>：+15%。</p>
+<p id="line-434"><span class="term">天舞刀</span>：每次命中+5%，最多10层。</p>
 <h3 id="琢技增伤">琢技增伤</h3>
-<pre tabindex="0" id="line-434"><code>琢技增伤 <i>=</i> 10% <i>+</i> 琢技威力增伤 <i>+</i> 琢技连击增伤（仅武技） <i>+</i> 琢技增强 <i>+</i> 琢技造成的伤害增加倍率</code></pre>
-<pre tabindex="0" id="line-438"><code>琢技威力增伤 <i>=</i> PLERP(琢技威力)。</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;琢技威力增伤&quot;,&quot;xLabel&quot;:&quot;琢技威力&quot;,&quot;x&quot;:[&quot;10&quot;,&quot;200&quot;,&quot;400&quot;,&quot;600&quot;,&quot;800&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;琢技威力增伤&quot;,&quot;values&quot;:[&quot;0%&quot;,&quot;10%&quot;,&quot;20%&quot;,&quot;25%&quot;,&quot;30%&quot;]}]}"><table><thead><tr id="line-440"><th>琢技威力</th><th class="numeric">10</th><th class="numeric">200</th><th class="numeric">400</th><th class="numeric">600</th><th class="numeric">800</th></tr></thead><tbody><tr id="line-442"><td>琢技威力增伤</td><td class="numeric">0%</td><td class="numeric">10%</td><td class="numeric">20%</td><td class="numeric">25%</td><td class="numeric">30%</td></tr></tbody></table></div>
-<p id="line-444"><span class="term">琢技连击增伤</span>：琢技期间，出招前已记录的武技每种 +10%，最高 +50%。习得「秘奥·武士」后，上限提高至 +100%，紫电计 +20%，朝风不增加层数。</p>
-<p id="line-446"><span class="term">琢技增强</span>：取最高。</p>
+<pre tabindex="0" id="line-438"><code>琢技增伤 <i>=</i> 10% <i>+</i> 琢技威力增伤 <i>+</i> 琢技连击增伤（仅武技） <i>+</i> 琢技增强 <i>+</i> 琢技造成的伤害增加倍率</code></pre>
+<pre tabindex="0" id="line-442"><code>琢技威力增伤 <i>=</i> PLERP(琢技威力)。</code></pre>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;琢技威力增伤&quot;,&quot;xLabel&quot;:&quot;琢技威力&quot;,&quot;x&quot;:[&quot;10&quot;,&quot;200&quot;,&quot;400&quot;,&quot;600&quot;,&quot;800&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;琢技威力增伤&quot;,&quot;values&quot;:[&quot;0%&quot;,&quot;10%&quot;,&quot;20%&quot;,&quot;25%&quot;,&quot;30%&quot;]}]}"><table><thead><tr id="line-444"><th>琢技威力</th><th class="numeric">10</th><th class="numeric">200</th><th class="numeric">400</th><th class="numeric">600</th><th class="numeric">800</th></tr></thead><tbody><tr id="line-446"><td>琢技威力增伤</td><td class="numeric">0%</td><td class="numeric">10%</td><td class="numeric">20%</td><td class="numeric">25%</td><td class="numeric">30%</td></tr></tbody></table></div>
+<p id="line-448"><span class="term">琢技连击增伤</span>：琢技期间，出招前已记录的武技每种 +10%，最高 +50%。习得「秘奥·武士」后，上限提高至 +100%，紫电计 +20%，朝风不增加层数。</p>
+<p id="line-450"><span class="term">琢技增强</span>：取最高。</p>
 <ul>
-<li id="line-446-1">琢技符 +20%。
+<li id="line-450-1">琢技符 +20%。
 </li>
-<li id="line-446-2">流轮之法 +10%。
+<li id="line-450-2">流轮之法 +10%。
 </li>
 </ul>
-<p id="line-448"><span class="term">琢技造成的伤害增加倍率</span>：</p>
+<p id="line-452"><span class="term">琢技造成的伤害增加倍率</span>：</p>
 <ul>
-<li id="line-448-1">琢技诸刃之法、爱宕权现5 +20%。
+<li id="line-452-1">琢技诸刃之法、爱宕权现5 +20%。
 </li>
-<li id="line-448-2">琢技重刚之法 +8%。
+<li id="line-452-2">琢技重刚之法 +8%。
 </li>
-<li id="line-448-3">琢技重刚之法改 +13%。
+<li id="line-452-3">琢技重刚之法改 +13%。
 </li>
-<li id="line-448-4">草薙（武士·火）按守护灵面板取值。
+<li id="line-452-4">草薙（武士·火）按守护灵面板取值。
 </li>
 </ul>
 <h3 id="其它增伤">其它增伤</h3>
 <ul>
-<li id="line-452"><span class="term">幻术升腾之法</span>：+12%。
+<li id="line-456"><span class="term">幻术升腾之法</span>：+12%。
 </li>
-<li id="line-453"><span class="term">幻龙之法</span>：+12%。
+<li id="line-457"><span class="term">幻龙之法</span>：+12%。
 </li>
-<li id="line-454"><span class="term">逆炎之法</span>：+15%。
+<li id="line-458"><span class="term">逆炎之法</span>：+15%。
 </li>
-<li id="line-455"><span class="term">武之深奥</span>：武技或强攻击 +6%（物理和属性）。追击或近身刺击 +15%（仅物理）。Buff 部分见 <a href="#造成伤害增加">B 区</a>。
+<li id="line-459"><span class="term">武之深奥</span>：武技或强攻击 +6%（物理和属性）。追击或近身刺击 +15%（仅物理）。Buff 部分见 <a href="#造成伤害增加">B 区</a>。
 </li>
-<li id="line-456"><span class="term">咒之深奥</span>：阴阳术伤害 +50%。使役符的加成见 <a href="#间接加成-g">G 区</a>。
+<li id="line-460"><span class="term">咒之深奥</span>：阴阳术伤害 +50%。使役符的加成见 <a href="#间接加成-g">G 区</a>。
 </li>
-<li id="line-457"><span class="term">通往修罗道的指引</span>（要求本体判定）：近战伤害 +20%。
+<li id="line-461"><span class="term">通往修罗道的指引</span>（要求本体判定）：近战伤害 +20%。
 </li>
-<li id="line-458"><span class="term">对妖战术、对人战术</span>（仅物理，要求本体判定）
+<li id="line-462"><span class="term">对妖战术、对人战术</span>（仅物理，要求本体判定）
 <ul>
-<li id="line-459">B− +4.9%，B +5.1%，B+ +5.3%，A− +7.7%，A +8%。
+<li id="line-463">B− +4.9%，B +5.1%，B+ +5.3%，A− +7.7%，A +8%。
 </li>
-<li id="line-460">AA− +8.6%，AA +8.9%，AA+ +9.2%，AAA− +9.5%。
+<li id="line-464">AA− +8.6%，AA +8.9%，AA+ +9.2%，AAA− +9.5%。
 </li>
 </ul>
 </li>
-<li id="line-461"><span class="term">绝妙追杀</span>（仅物理，普通近战要求本体判定）：见<a href="ratings.html">D-A效果速查表</a>。
+<li id="line-465"><span class="term">绝妙追杀</span>（仅物理，普通近战要求本体判定）：见<a href="ratings.html">D-A效果速查表</a>。
 </li>
-<li id="line-462"><span class="term">攻防强化(XX)</span>：<code class="expression">(5 <i>+</i> 0.3 <i>×</i> 评级编号 c)%</code>。
+<li id="line-466"><span class="term">攻防强化(XX)</span>：<code class="expression">(5 <i>+</i> 0.3 <i>×</i> 评级编号 c)%</code>。
 <ul>
-<li id="line-463">c 是攻防强化的评级编号，从 D− 到 AAA+ 依次为 0～17。例如，A 对应 10。
+<li id="line-467">c 是攻防强化的评级编号，从 D− 到 AAA+ 依次为 0～17。例如，A 对应 10。
 </li>
 </ul>
 </li>
-<li id="line-464"><span class="term">追击和近身刺击伤害增加</span>（绘卷特殊规则）：按档位 +30%/+60%/+100%。
+<li id="line-468"><span class="term">追击和近身刺击伤害增加</span>（绘卷特殊规则）：按档位 +30%/+60%/+100%。
 </li>
-<li id="line-465"><span class="term">强化残波</span>（岛原一揆军代表2）：+15%。
+<li id="line-469"><span class="term">强化残波</span>（岛原一揆军代表2）：+15%。
 </li>
-<li id="line-466"><span class="term">连续攻击伤害增加</span>（二天一流4）：见<a href="ratings.html">D-A效果速查表</a>。
+<li id="line-470"><span class="term">连续攻击伤害增加</span>（二天一流4）：见<a href="ratings.html">D-A效果速查表</a>。
 </li>
-<li id="line-467"><span class="term">神之祝子5</span>（使用御神水时赋予阴阳术威力增强）：+10%。
+<li id="line-471"><span class="term">神之祝子5</span>（使用御神水时赋予阴阳术威力增强）：+10%。
 </li>
-<li id="line-468"><span class="term">紫电一闪</span>（大国主6，固定 A）：+50%。
+<li id="line-472"><span class="term">紫电一闪</span>（大国主6，固定 A）：+50%。
 </li>
-<li id="line-469"><span class="term">蓄灵转炎</span>（继承按针之名者6、帝国的荣光6，后者要求本体判定）：+50%，精华槽不足<code class="expression">（1.27 <i>×</i> 5 <i>×</i> 动作值）</code>时，增伤按比例降低。
+<li id="line-473"><span class="term">蓄灵转炎</span>（继承按针之名者6、帝国的荣光6，后者要求本体判定）：+50%，精华槽不足<code class="expression">（1.27 <i>×</i> 5 <i>×</i> 动作值）</code>时，增伤按比例降低。
 </li>
-<li id="line-470"><span class="term">灵力转炎</span>（怨恨盖世7，仅属性）：+150%，灵力不足<code class="expression">（1.27 <i>×</i> 5 <i>×</i> 动作值）</code>时，增伤按比例降低。
+<li id="line-474"><span class="term">灵力转炎</span>（怨恨盖世7，仅属性）：+150%，灵力不足<code class="expression">（1.27 <i>×</i> 5 <i>×</i> 动作值）</code>时，增伤按比例降低。
 </li>
-<li id="line-471"><span class="term">不可违背武士道</span>（新选组，要求本体判定）：见<a href="ratings.html">D-A效果速查表</a>。
+<li id="line-475"><span class="term">不可违背武士道</span>（新选组，要求本体判定）：见<a href="ratings.html">D-A效果速查表</a>。
 </li>
-<li id="line-472"><span class="term">如火赤备</span>（井伊家）：官职等级为足轻～中老时，每件赤备大将大铠防具依次增伤 2.0%、2.1%、2.3%、2.4%、2.6%、2.7%、2.9%、3.0%，中老以上同中老。
+<li id="line-476"><span class="term">如火赤备</span>（井伊家）：官职等级为足轻～中老时，每件赤备大将大铠防具依次增伤 2.0%、2.1%、2.3%、2.4%、2.6%、2.7%、2.9%、3.0%，中老以上同中老。
 <ul>
-<li id="line-473">武器不计入，八尺琼勾玉不影响加成。
+<li id="line-477">武器不计入，八尺琼勾玉不影响加成。
 </li>
-<li id="line-474">当前所属井伊家时，官职视作 +1 级。
+<li id="line-478">当前所属井伊家时，官职视作 +1 级。
 </li>
 </ul>
 </li>
-<li id="line-475"><span class="term">破魔矢对妖增伤</span>（仅物理）：<code class="expression"><i>+</i>50% <i>+</i> 向下取整(阴阳术力 <i>×</i> 0.08) <i>×</i> 0.1%</code>。
+<li id="line-479"><span class="term">破魔矢对妖增伤</span>（仅物理）：<code class="expression"><i>+</i>50% <i>+</i> 向下取整(阴阳术力 <i>×</i> 0.08) <i>×</i> 0.1%</code>。
 </li>
 </ul>
 <h2 id="临时增伤-b">临时增伤 B</h2>
-<pre tabindex="0" id="line-479"><code>B <i>=</i> MERGE(近战增益, 武技增益, 敢死背水与狂乱增益, 吸灵之法,
+<pre tabindex="0" id="line-483"><code>B <i>=</i> MERGE(近战增益, 武技增益, 敢死背水与狂乱增益, 吸灵之法,
       造成伤害状态与空手加成, 援妖符, 多才多艺增益,
       天地流人, 灵怪连击, 狙击符, 忍术增益)
   <i>=</i> (坚若盘石 <i>×</i> 流连若舞 <i>×</i> 千手千变 <i>×</i> 三贵子的恩惠 <i>×</i> 残心·天 <i>×</i> 转攻之法 <i>×</i> 劫火 <i>×</i> 发扬修正
@@ -408,387 +411,395 @@
      <i>−</i> 10)
     <i>×</i> min(造成伤害增加 <i>×</i> 造成伤害减少 <i>×</i> 宿心升华 <i>×</i> 拳力符, 1)
     <i>×</i> min(狙击符, 1)</code></pre>
-<p id="line-499"><span class="term">吸灵之法</span>：1.1，仅对守护灵技生效。</p>
-<p id="line-501"><span class="term">援妖符</span>：1.20，仅对使役符造成的伤害生效。</p>
-<p id="line-503"><span class="term">天地流人</span>：1～6 层依次为 1.02、1.06、1.12、1.135、1.15、1.16。</p>
-<p id="line-505"><span class="term">灵怪连击</span>（梦想乱世者6）：1～4 层依次为 1.10、1.20、1.30、1.40。</p>
-<p id="line-507"><span class="term">狙击符</span>：默认为 1，蓄力 1～4 层依次为 1.20、1.60、2.40、4.00。</p>
+<p id="line-503"><span class="term">吸灵之法</span>：1.1，仅对守护灵技生效。</p>
+<p id="line-505"><span class="term">援妖符</span>：1.20，仅对使役符造成的伤害生效。</p>
+<p id="line-507"><span class="term">天地流人</span>：1～6 层依次为 1.02、1.06、1.12、1.135、1.15、1.16。</p>
+<p id="line-509"><span class="term">灵怪连击</span>（梦想乱世者6）：1～4 层依次为 1.10、1.20、1.30、1.40。</p>
+<p id="line-511"><span class="term">狙击符</span>：默认为 1，蓄力 1～4 层依次为 1.20、1.60、2.40、4.00。</p>
 <h3 id="近战增益">近战增益</h3>
-<p id="line-510">（要求本体判定）</p>
-<pre tabindex="0" id="line-511"><code>近战增益 <i>=</i> 坚若盘石 <i>×</i> 流连若舞 <i>×</i> 千手千变 <i>×</i> 三贵子的恩惠 <i>×</i> 残心·天 <i>×</i> 转攻之法 <i>×</i> 劫火 <i>×</i> 发扬修正</code></pre>
+<p id="line-514">（要求本体判定）</p>
+<pre tabindex="0" id="line-515"><code>近战增益 <i>=</i> 坚若盘石 <i>×</i> 流连若舞 <i>×</i> 千手千变 <i>×</i> 三贵子的恩惠 <i>×</i> 残心·天 <i>×</i> 转攻之法 <i>×</i> 劫火 <i>×</i> 发扬修正</code></pre>
 <ul>
-<li id="line-513"><span class="term">坚若盘石</span>（不动明王7）：1～9 层依次为 1.10、1.14、1.18、1.22、1.25、1.28、1.30、1.32、1.36。
+<li id="line-517"><span class="term">坚若盘石</span>（不动明王7）：1～9 层依次为 1.10、1.14、1.18、1.22、1.25、1.28、1.30、1.32、1.36。
 </li>
-<li id="line-514"><span class="term">流连若舞</span>（天钿女7）：1～9 层依次为 1.07、1.14、1.20、1.25、1.29、1.32、1.35、1.37、1.41。
+<li id="line-518"><span class="term">流连若舞</span>（天钿女7）：1～9 层依次为 1.07、1.14、1.20、1.25、1.29、1.32、1.35、1.37、1.41。
 </li>
-<li id="line-515"><span class="term">千手千变</span>：1～6 层依次为 1.02、1.06、1.12、1.135、1.15、1.16。
+<li id="line-519"><span class="term">千手千变</span>：1～6 层依次为 1.02、1.06、1.12、1.135、1.15、1.16。
 </li>
-<li id="line-516"><span class="term">三贵子的恩惠</span>（伊邪那岐7）：3 层时为 1.30。
+<li id="line-520"><span class="term">三贵子的恩惠</span>（伊邪那岐7）：3 层时为 1.30。
 </li>
-<li id="line-517"><span class="term">残心·天</span>（最大残心时）：1.10。
+<li id="line-521"><span class="term">残心·天</span>（最大残心时）：1.10。
 </li>
-<li id="line-518"><span class="term">转攻之法</span>：1.06。
+<li id="line-522"><span class="term">转攻之法</span>：1.06。
 </li>
-<li id="line-519"><span class="term">劫火</span>（旋棍）：<code class="expression">min(1.40, 1.05 <i>+</i> 0.025 <i>×</i> 续层次数)</code>。
+<li id="line-523"><span class="term">劫火</span>（旋棍）：<code class="expression">min(1.40, 1.05 <i>+</i> 0.025 <i>×</i> 续层次数)</code>。
 </li>
-<li id="line-520"><span class="term">发扬修正</span>：阴阳术发扬（月读7）和使役发扬（猿田彦6）互斥，最后施放的生效，根据术力（阴阳术发扬） / <code class="expression">魂核攻击力 <i>×</i> 10</code>（使役发扬）和发扬技能的评级 c 获得修正（见下表）。
+<li id="line-524"><span class="term">发扬修正</span>：阴阳术发扬（月读7）和使役发扬（猿田彦6）互斥，最后施放的生效，根据术力（阴阳术发扬） / <code class="expression">魂核攻击力 <i>×</i> 10</code>（使役发扬）和发扬技能的评级 c 获得修正（见下表）。
 </li>
 </ul>
-<pre tabindex="0" id="line-522"><code>发扬修正 <i>=</i> PLERP(阴阳术力 or 魂核攻击力 <i>×</i> 10)。</code></pre>
-<p id="line-524"><code class="expression">（阴阳术力 or 魂核攻击力 <i>×</i> 10）</code>上限为 1000。<span class="term">评级 c</span> 是发扬效果的评级编号，从 D− 到 AAA+ 依次为 0～17。例如，A− 对应 9，A 对应 10。魂核攻击力指魂核的面板攻击力。</p>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;发扬修正&quot;,&quot;xLabel&quot;:&quot;阴阳术力 or 魂核攻击力 × 10&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;500&quot;,&quot;600&quot;,&quot;800&quot;,&quot;1000&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;发扬修正&quot;}],&quot;grades&quot;:[{&quot;name&quot;:&quot;D−&quot;,&quot;c&quot;:0,&quot;values&quot;:[&quot;1&quot;,&quot;1.062&quot;,&quot;1.087&quot;,&quot;1.162&quot;,&quot;1.262&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;D&quot;,&quot;c&quot;:1,&quot;values&quot;:[&quot;1&quot;,&quot;1.064&quot;,&quot;1.089&quot;,&quot;1.164&quot;,&quot;1.264&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;D+&quot;,&quot;c&quot;:2,&quot;values&quot;:[&quot;1&quot;,&quot;1.066&quot;,&quot;1.091&quot;,&quot;1.166&quot;,&quot;1.266&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;C−&quot;,&quot;c&quot;:3,&quot;values&quot;:[&quot;1&quot;,&quot;1.068&quot;,&quot;1.093&quot;,&quot;1.168&quot;,&quot;1.268&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;C&quot;,&quot;c&quot;:4,&quot;values&quot;:[&quot;1&quot;,&quot;1.07&quot;,&quot;1.095&quot;,&quot;1.17&quot;,&quot;1.27&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;C+&quot;,&quot;c&quot;:5,&quot;values&quot;:[&quot;1&quot;,&quot;1.072&quot;,&quot;1.097&quot;,&quot;1.172&quot;,&quot;1.272&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;B−&quot;,&quot;c&quot;:6,&quot;values&quot;:[&quot;1&quot;,&quot;1.074&quot;,&quot;1.099&quot;,&quot;1.174&quot;,&quot;1.274&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;B&quot;,&quot;c&quot;:7,&quot;values&quot;:[&quot;1&quot;,&quot;1.076&quot;,&quot;1.101&quot;,&quot;1.176&quot;,&quot;1.276&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;B+&quot;,&quot;c&quot;:8,&quot;values&quot;:[&quot;1&quot;,&quot;1.078&quot;,&quot;1.103&quot;,&quot;1.178&quot;,&quot;1.278&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;A−&quot;,&quot;c&quot;:9,&quot;values&quot;:[&quot;1&quot;,&quot;1.08&quot;,&quot;1.105&quot;,&quot;1.18&quot;,&quot;1.28&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;A&quot;,&quot;c&quot;:10,&quot;values&quot;:[&quot;1&quot;,&quot;1.1&quot;,&quot;1.125&quot;,&quot;1.2&quot;,&quot;1.3&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;A+&quot;,&quot;c&quot;:11,&quot;values&quot;:[&quot;1&quot;,&quot;1.105&quot;,&quot;1.13&quot;,&quot;1.205&quot;,&quot;1.305&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AA−&quot;,&quot;c&quot;:12,&quot;values&quot;:[&quot;1&quot;,&quot;1.11&quot;,&quot;1.135&quot;,&quot;1.21&quot;,&quot;1.31&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AA&quot;,&quot;c&quot;:13,&quot;values&quot;:[&quot;1&quot;,&quot;1.115&quot;,&quot;1.14&quot;,&quot;1.215&quot;,&quot;1.315&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AA+&quot;,&quot;c&quot;:14,&quot;values&quot;:[&quot;1&quot;,&quot;1.12&quot;,&quot;1.145&quot;,&quot;1.22&quot;,&quot;1.32&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AAA−&quot;,&quot;c&quot;:15,&quot;values&quot;:[&quot;1&quot;,&quot;1.125&quot;,&quot;1.15&quot;,&quot;1.225&quot;,&quot;1.325&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AAA&quot;,&quot;c&quot;:16,&quot;values&quot;:[&quot;1&quot;,&quot;1.13&quot;,&quot;1.155&quot;,&quot;1.23&quot;,&quot;1.33&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AAA+&quot;,&quot;c&quot;:17,&quot;values&quot;:[&quot;1&quot;,&quot;1.135&quot;,&quot;1.16&quot;,&quot;1.235&quot;,&quot;1.335&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]}],&quot;initialGrade&quot;:10}"><table><thead><tr id="line-526"><th class="numeric"><code class="expression">阴阳术力 or 魂核攻击力 <i>×</i> 10</code></th><th class="numeric">D−～A−<code class="expression">（c <i>=</i> 0～9）</code></th><th class="numeric">A～AAA+<code class="expression">（c <i>=</i> 10～17）</code></th></tr></thead><tbody><tr id="line-528"><td class="numeric">0</td><td class="numeric">1</td><td class="numeric">1</td></tr><tr id="line-529"><td class="numeric">500</td><td class="numeric"><code class="expression">1.062 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.05 <i>+</i> 0.005c</code></td></tr><tr id="line-530"><td class="numeric">600</td><td class="numeric"><code class="expression">1.087 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.075 <i>+</i> 0.005c</code></td></tr><tr id="line-531"><td class="numeric">800</td><td class="numeric"><code class="expression">1.162 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.15 <i>+</i> 0.005c</code></td></tr><tr id="line-532"><td class="numeric">1000</td><td class="numeric"><code class="expression">1.262 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.25 <i>+</i> 0.005c</code></td></tr></tbody></table></div>
+<pre tabindex="0" id="line-526"><code>发扬修正 <i>=</i> PLERP(阴阳术力 or 魂核攻击力 <i>×</i> 10)。</code></pre>
+<p id="line-528"><code class="expression">（阴阳术力 or 魂核攻击力 <i>×</i> 10）</code>上限为 1000。<span class="term">评级 c</span> 是发扬效果的评级编号，从 D− 到 AAA+ 依次为 0～17。例如，A− 对应 9，A 对应 10。魂核攻击力指魂核的面板攻击力。</p>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;发扬修正&quot;,&quot;xLabel&quot;:&quot;阴阳术力 or 魂核攻击力 × 10&quot;,&quot;x&quot;:[&quot;0&quot;,&quot;500&quot;,&quot;600&quot;,&quot;800&quot;,&quot;1000&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;发扬修正&quot;}],&quot;grades&quot;:[{&quot;name&quot;:&quot;D−&quot;,&quot;c&quot;:0,&quot;values&quot;:[&quot;1&quot;,&quot;1.062&quot;,&quot;1.087&quot;,&quot;1.162&quot;,&quot;1.262&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;D&quot;,&quot;c&quot;:1,&quot;values&quot;:[&quot;1&quot;,&quot;1.064&quot;,&quot;1.089&quot;,&quot;1.164&quot;,&quot;1.264&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;D+&quot;,&quot;c&quot;:2,&quot;values&quot;:[&quot;1&quot;,&quot;1.066&quot;,&quot;1.091&quot;,&quot;1.166&quot;,&quot;1.266&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;C−&quot;,&quot;c&quot;:3,&quot;values&quot;:[&quot;1&quot;,&quot;1.068&quot;,&quot;1.093&quot;,&quot;1.168&quot;,&quot;1.268&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;C&quot;,&quot;c&quot;:4,&quot;values&quot;:[&quot;1&quot;,&quot;1.07&quot;,&quot;1.095&quot;,&quot;1.17&quot;,&quot;1.27&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;C+&quot;,&quot;c&quot;:5,&quot;values&quot;:[&quot;1&quot;,&quot;1.072&quot;,&quot;1.097&quot;,&quot;1.172&quot;,&quot;1.272&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;B−&quot;,&quot;c&quot;:6,&quot;values&quot;:[&quot;1&quot;,&quot;1.074&quot;,&quot;1.099&quot;,&quot;1.174&quot;,&quot;1.274&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;B&quot;,&quot;c&quot;:7,&quot;values&quot;:[&quot;1&quot;,&quot;1.076&quot;,&quot;1.101&quot;,&quot;1.176&quot;,&quot;1.276&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;B+&quot;,&quot;c&quot;:8,&quot;values&quot;:[&quot;1&quot;,&quot;1.078&quot;,&quot;1.103&quot;,&quot;1.178&quot;,&quot;1.278&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;A−&quot;,&quot;c&quot;:9,&quot;values&quot;:[&quot;1&quot;,&quot;1.08&quot;,&quot;1.105&quot;,&quot;1.18&quot;,&quot;1.28&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.062 + 0.002c&quot;,&quot;1.087 + 0.002c&quot;,&quot;1.162 + 0.002c&quot;,&quot;1.262 + 0.002c&quot;]},{&quot;name&quot;:&quot;A&quot;,&quot;c&quot;:10,&quot;values&quot;:[&quot;1&quot;,&quot;1.1&quot;,&quot;1.125&quot;,&quot;1.2&quot;,&quot;1.3&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;A+&quot;,&quot;c&quot;:11,&quot;values&quot;:[&quot;1&quot;,&quot;1.105&quot;,&quot;1.13&quot;,&quot;1.205&quot;,&quot;1.305&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AA−&quot;,&quot;c&quot;:12,&quot;values&quot;:[&quot;1&quot;,&quot;1.11&quot;,&quot;1.135&quot;,&quot;1.21&quot;,&quot;1.31&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AA&quot;,&quot;c&quot;:13,&quot;values&quot;:[&quot;1&quot;,&quot;1.115&quot;,&quot;1.14&quot;,&quot;1.215&quot;,&quot;1.315&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AA+&quot;,&quot;c&quot;:14,&quot;values&quot;:[&quot;1&quot;,&quot;1.12&quot;,&quot;1.145&quot;,&quot;1.22&quot;,&quot;1.32&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AAA−&quot;,&quot;c&quot;:15,&quot;values&quot;:[&quot;1&quot;,&quot;1.125&quot;,&quot;1.15&quot;,&quot;1.225&quot;,&quot;1.325&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AAA&quot;,&quot;c&quot;:16,&quot;values&quot;:[&quot;1&quot;,&quot;1.13&quot;,&quot;1.155&quot;,&quot;1.23&quot;,&quot;1.33&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]},{&quot;name&quot;:&quot;AAA+&quot;,&quot;c&quot;:17,&quot;values&quot;:[&quot;1&quot;,&quot;1.135&quot;,&quot;1.16&quot;,&quot;1.235&quot;,&quot;1.335&quot;],&quot;formulas&quot;:[&quot;1&quot;,&quot;1.05 + 0.005c&quot;,&quot;1.075 + 0.005c&quot;,&quot;1.15 + 0.005c&quot;,&quot;1.25 + 0.005c&quot;]}],&quot;initialGrade&quot;:10}"><table><thead><tr id="line-530"><th class="numeric"><code class="expression">阴阳术力 or 魂核攻击力 <i>×</i> 10</code></th><th class="numeric">D−～A−<code class="expression">（c <i>=</i> 0～9）</code></th><th class="numeric">A～AAA+<code class="expression">（c <i>=</i> 10～17）</code></th></tr></thead><tbody><tr id="line-532"><td class="numeric">0</td><td class="numeric">1</td><td class="numeric">1</td></tr><tr id="line-533"><td class="numeric">500</td><td class="numeric"><code class="expression">1.062 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.05 <i>+</i> 0.005c</code></td></tr><tr id="line-534"><td class="numeric">600</td><td class="numeric"><code class="expression">1.087 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.075 <i>+</i> 0.005c</code></td></tr><tr id="line-535"><td class="numeric">800</td><td class="numeric"><code class="expression">1.162 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.15 <i>+</i> 0.005c</code></td></tr><tr id="line-536"><td class="numeric">1000</td><td class="numeric"><code class="expression">1.262 <i>+</i> 0.002c</code></td><td class="numeric"><code class="expression">1.25 <i>+</i> 0.005c</code></td></tr></tbody></table></div>
 <h3 id="武技增益">武技增益</h3>
-<pre tabindex="0" id="line-536"><code>武技增益 <i>=</i> 次技增强 <i>×</i> 烟焰 <i>×</i> 武神之道 <i>×</i> 祓除常世·蓄 <i>×</i> 踏鸣</code></pre>
+<pre tabindex="0" id="line-540"><code>武技增益 <i>=</i> 次技增强 <i>×</i> 烟焰 <i>×</i> 武神之道 <i>×</i> 祓除常世·蓄 <i>×</i> 踏鸣</code></pre>
 <ul>
-<li id="line-538"><span class="term">次技增强</span>：取最高。
+<li id="line-542"><span class="term">次技增强</span>：取最高。
 <ul>
-<li id="line-538-1">犹如满潮（梦想一刀6）提供 1.25。
+<li id="line-542-1">犹如满潮（梦想一刀6）提供 1.25。
 </li>
-<li id="line-538-2">烈火般的反骨6提供 1.20。
+<li id="line-542-2">烈火般的反骨6提供 1.20。
 </li>
-<li id="line-538-3">遁转强袭提供 1.11。
+<li id="line-542-3">遁转强袭提供 1.11。
 </li>
 </ul>
 </li>
-<li id="line-539"><span class="term">烟焰</span>（手甲钩奥义）：1.20。烟焰赋予的「次技增强」与普通「次技增强」同名但不同类，可以乘算。
+<li id="line-543"><span class="term">烟焰</span>（手甲钩奥义）：1.20。烟焰赋予的「次技增强」与普通「次技增强」同名但不同类，可以乘算。
 </li>
-<li id="line-540"><span class="term">武神之道</span>（藏王权现7）：<code class="expression">1.05 <i>+</i> 0.05 <i>×</i> 层数</code>（1～9 层），0层无修正。
+<li id="line-544"><span class="term">武神之道</span>（藏王权现7）：<code class="expression">1.05 <i>+</i> 0.05 <i>×</i> 层数</code>（1～9 层），0层无修正。
 </li>
-<li id="line-541"><span class="term">祓除常世·蓄</span>（伊邪那岐5）：1.12。
+<li id="line-545"><span class="term">祓除常世·蓄</span>（伊邪那岐5）：1.12。
 </li>
-<li id="line-542"><span class="term">踏鸣</span>（仅物理）：1.20。
+<li id="line-546"><span class="term">踏鸣</span>（仅物理）：1.20。
 </li>
 </ul>
 <h3 id="敢死背水与狂乱增益仅物理近战伤害">敢死背水与狂乱增益（仅物理近战伤害）</h3>
-<pre tabindex="0" id="line-546"><code>敢死背水与狂乱增益 <i>=</i> 底力增伤 <i>×</i> 狂乱</code></pre>
+<pre tabindex="0" id="line-550"><code>敢死背水与狂乱增益 <i>=</i> 底力增伤 <i>×</i> 狂乱</code></pre>
 <ul>
-<li id="line-548"><span class="term">底力增伤</span>：只取最后施放的。
+<li id="line-552"><span class="term">底力增伤</span>：只取最后施放的。
 <ul>
-<li id="line-550"><span class="term">敢死符</span>：<code class="expression">1.60 <i>+</i> 0.001 <i>×</i> 术力</code>。
+<li id="line-554"><span class="term">敢死符</span>：<code class="expression">1.60 <i>+</i> 0.001 <i>×</i> 术力</code>。
 </li>
-<li id="line-551"><span class="term">背水符</span>：<code class="expression">1.50 <i>+</i> 0.001 <i>×</i> 术力</code>。
+<li id="line-555"><span class="term">背水符</span>：<code class="expression">1.50 <i>+</i> 0.001 <i>×</i> 术力</code>。
 </li>
-<li id="line-552"><span class="term">死里求生丸</span>：1.50。
+<li id="line-556"><span class="term">死里求生丸</span>：1.50。
 </li>
 </ul>
 </li>
-<li id="line-553"><span class="term">狂乱</span>：1.50。
+<li id="line-557"><span class="term">狂乱</span>：1.50。
 </li>
 </ul>
 <h3 id="造成伤害状态与空手加成">造成伤害状态与空手加成</h3>
-<pre tabindex="0" id="line-557"><code>造成伤害状态与空手加成 <i>=</i> 造成伤害增加 <i>×</i> 造成伤害减少 <i>×</i> 宿心升华 <i>×</i> 拳力符</code></pre>
-<p id="line-559">计算守护灵技伤害时，前三项取 1。</p>
+<pre tabindex="0" id="line-561"><code>造成伤害状态与空手加成 <i>=</i> 造成伤害增加 <i>×</i> 造成伤害减少 <i>×</i> 宿心升华 <i>×</i> 拳力符</code></pre>
+<p id="line-563">计算守护灵技伤害时，前三项取 1。</p>
 <h4 id="造成伤害增加">造成伤害增加</h4>
-<p id="line-563"><span class="term">造成伤害增加</span>：取最高。</p>
+<p id="line-567"><span class="term">造成伤害增加</span>：取最高。</p>
 <ul>
-<li id="line-565"><span class="term">修罗符</span>：<code class="expression">1.40 <i>+</i> 0.0002 <i>×</i> 阴阳术力 q</code>。
+<li id="line-569"><span class="term">修罗符</span>：<code class="expression">1.40 <i>+</i> 0.0002 <i>×</i> 阴阳术力 q</code>。
 </li>
-<li id="line-566"><span class="term">刚力符</span>：<code class="expression">1.15 <i>+</i> 0.0001 <i>×</i> 阴阳术力 q</code>。
+<li id="line-570"><span class="term">刚力符</span>：<code class="expression">1.15 <i>+</i> 0.0001 <i>×</i> 阴阳术力 q</code>。
 </li>
-<li id="line-567"><span class="term">吸收精华/祓除常世/陷入异常状态时赋予造成伤害增加、反攻识破、大绵津见3</span>：1.10。
+<li id="line-571"><span class="term">吸收精华/祓除常世/陷入异常状态时赋予造成伤害增加、反攻识破、大绵津见3</span>：1.10。
 </li>
-<li id="line-568"><span class="term">敌人精力耗尽时赋予造成伤害增加</span>（绘卷）：1.10。
+<li id="line-572"><span class="term">敌人精力耗尽时赋予造成伤害增加</span>（绘卷）：1.10。
 </li>
-<li id="line-569"><span class="term">精力受到攻击降至50%以下时赋予造成伤害增加</span>（细川家）：1.10。
+<li id="line-573"><span class="term">精力受到攻击降至50%以下时赋予造成伤害增加</span>（细川家）：1.10。
 </li>
-<li id="line-570"><span class="term">格挡赋予造成伤害增加或延长效果</span>（反攻格挡、柳生表里剑2）：1.10。
+<li id="line-574"><span class="term">格挡赋予造成伤害增加或延长效果</span>（反攻格挡、柳生表里剑2）：1.10。
 </li>
-<li id="line-571"><span class="term">气焰</span>（手斧）：1.10。
+<li id="line-575"><span class="term">气焰</span>（手斧）：1.10。
 </li>
-<li id="line-572"><span class="term">祓除常世·天</span>（武士技能）：1.12。
+<li id="line-576"><span class="term">祓除常世·天</span>（武士技能）：1.12。
 </li>
-<li id="line-573"><span class="term">刚力丹、武技/格挡成功/成功识破/阴阳术命中时赋予造成伤害增加</span>：1.15。
+<li id="line-577"><span class="term">刚力丹、武技/格挡成功/成功识破/阴阳术命中时赋予造成伤害增加</span>：1.15。
 </li>
-<li id="line-574"><span class="term">浮叶</span>（刀/忍刀）、<span class="term">流·天/流·天·缩</span>（双刀）：1.15。
+<li id="line-578"><span class="term">浮叶</span>（刀/忍刀）、<span class="term">流·天/流·天·缩</span>（双刀）：1.15。
 </li>
-<li id="line-575"><span class="term">空手攻击时赋予造成伤害增加</span>（天手力男5）：1.15。
+<li id="line-579"><span class="term">空手攻击时赋予造成伤害增加</span>（天手力男5）：1.15。
 </li>
-<li id="line-576"><span class="term">使役符命中时赋予造成伤害增加</span>（猿田彦3）：1.15。
+<li id="line-580"><span class="term">使役符命中时赋予造成伤害增加</span>（猿田彦3）：1.15。
 </li>
-<li id="line-577"><span class="term">打倒敌人/绝境时赋予造成伤害增加</span>：1.18。
+<li id="line-581"><span class="term">打倒敌人/绝境时赋予造成伤害增加</span>：1.18。
 </li>
-<li id="line-578"><span class="term">乱饮符、使用药品/使用仙药时赋予造成伤害增加、武之深奥赋予的伤害增加 Buff</span>：1.20。
+<li id="line-582"><span class="term">乱饮符、使用药品/使用仙药时赋予造成伤害增加、武之深奥赋予的伤害增加 Buff</span>：1.20。
 </li>
-<li id="line-579"><span class="term">招灾良机之法</span>（忍者技能）：1.20。
+<li id="line-583"><span class="term">招灾良机之法</span>（忍者技能）：1.20。
 </li>
-<li id="line-580"><span class="term">使用遁术时赋予造成伤害增加</span>（幕府密探总管7）：1.22。
+<li id="line-584"><span class="term">使用遁术时赋予造成伤害增加</span>（幕府密探总管7）：1.22。
 </li>
-<li id="line-581"><span class="term">牛头天王7、体之深奥</span>：1.25。
+<li id="line-585"><span class="term">牛头天王7、体之深奥</span>：1.25。
 </li>
-<li id="line-582"><span class="term">圆月剑</span>（刀）：1.30。
+<li id="line-586"><span class="term">圆月剑</span>（刀）：1.30。
 </li>
-<li id="line-583"><span class="term">朱夏</span>（锁镰）：1.30。
+<li id="line-587"><span class="term">朱夏</span>（锁镰）：1.30。
 </li>
-<li id="line-584"><span class="term">九十九化身结束时赋予造成伤害增加</span>（金虎鲸）：1.40。
+<li id="line-588"><span class="term">九十九化身结束时赋予造成伤害增加</span>（金虎鲸）：1.40。
 </li>
-<li id="line-585"><span class="term">双龙乱舞·贰</span>（机关棍）：1.50。
+<li id="line-589"><span class="term">双龙乱舞·贰</span>（机关棍）：1.50。
 </li>
-<li id="line-586"><span class="term">捕缚·贰</span>（枪）：1.60。
+<li id="line-590"><span class="term">捕缚·贰</span>（枪）：1.60。
 </li>
 </ul>
 <h4 id="造成伤害减少">造成伤害减少</h4>
-<p id="line-590"><span class="term">造成伤害减少</span>：乱饮符增益结束后为 0.85。</p>
+<p id="line-594"><span class="term">造成伤害减少</span>：乱饮符增益结束后为 0.85。</p>
 <h4 id="宿心升华">宿心升华</h4>
-<pre tabindex="0" id="line-594"><code>宿心升华倍率 <i>=</i> PLERP(爱用度)</code></pre>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;宿心升华倍率&quot;,&quot;xLabel&quot;:&quot;爱用度&quot;,&quot;x&quot;:[&quot;300&quot;,&quot;550&quot;,&quot;750&quot;,&quot;900&quot;,&quot;999&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;宿心升华倍率&quot;,&quot;values&quot;:[&quot;1.350&quot;,&quot;1.375&quot;,&quot;1.400&quot;,&quot;1.425&quot;,&quot;1.450&quot;]}]}"><table><thead><tr id="line-598"><th>爱用度</th><th class="numeric">300</th><th class="numeric">550</th><th class="numeric">750</th><th class="numeric">900</th><th class="numeric">999</th></tr></thead><tbody><tr id="line-600"><td>宿心升华倍率</td><td class="numeric">1.350</td><td class="numeric">1.375</td><td class="numeric">1.400</td><td class="numeric">1.425</td><td class="numeric">1.450</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-598"><code>宿心升华倍率 <i>=</i> PLERP(爱用度)</code></pre>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;宿心升华倍率&quot;,&quot;xLabel&quot;:&quot;爱用度&quot;,&quot;x&quot;:[&quot;300&quot;,&quot;550&quot;,&quot;750&quot;,&quot;900&quot;,&quot;999&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;宿心升华倍率&quot;,&quot;values&quot;:[&quot;1.350&quot;,&quot;1.375&quot;,&quot;1.400&quot;,&quot;1.425&quot;,&quot;1.450&quot;]}]}"><table><thead><tr id="line-602"><th>爱用度</th><th class="numeric">300</th><th class="numeric">550</th><th class="numeric">750</th><th class="numeric">900</th><th class="numeric">999</th></tr></thead><tbody><tr id="line-604"><td>宿心升华倍率</td><td class="numeric">1.350</td><td class="numeric">1.375</td><td class="numeric">1.400</td><td class="numeric">1.425</td><td class="numeric">1.450</td></tr></tbody></table></div>
 <h4 id="拳力符">拳力符</h4>
-<pre tabindex="0" id="line-604"><code>拳力符 <i>=</i> 拳力符常驻修正 <i>×</i> 拳力符徒手攻击修正</code></pre>
+<pre tabindex="0" id="line-608"><code>拳力符 <i>=</i> 拳力符常驻修正 <i>×</i> 拳力符徒手攻击修正</code></pre>
 <ul>
-<li id="line-608"><span class="term">拳力符常驻修正</span>：空手时为 <code class="expression">1.20 <i>+</i> 0.0004 <i>×</i> 阴阳术力</code>。
+<li id="line-612"><span class="term">拳力符常驻修正</span>：空手时为 <code class="expression">1.20 <i>+</i> 0.0004 <i>×</i> 阴阳术力</code>。
 </li>
-<li id="line-609"><span class="term">拳力符徒手攻击修正</span>：拳力符生效时，徒手近战攻击额外乘 1.25。
+<li id="line-613"><span class="term">拳力符徒手攻击修正</span>：拳力符生效时，徒手近战攻击额外乘 1.25。
 </li>
 </ul>
 <h3 id="多才多艺增益">多才多艺增益</h3>
-<pre tabindex="0" id="line-613"><code>多才多艺增益 <i>=</i> 多才多艺 <i>×</i> 多艺真髓</code></pre>
+<pre tabindex="0" id="line-617"><code>多才多艺增益 <i>=</i> 多才多艺 <i>×</i> 多艺真髓</code></pre>
 <ul>
-<li id="line-615"><span class="term">多才多艺</span>：1～9 层依次为 1.042、1.084、1.126、1.168、1.21、1.252、1.294、1.336、1.42。
+<li id="line-619"><span class="term">多才多艺</span>：1～9 层依次为 1.042、1.084、1.126、1.168、1.21、1.252、1.294、1.336、1.42。
 </li>
-<li id="line-616"><span class="term">多艺真髓</span>（素盏呜尊7）：1.2。
+<li id="line-620"><span class="term">多艺真髓</span>（素盏呜尊7）：1.2。
 </li>
 </ul>
 <h3 id="忍术增益">忍术增益</h3>
-<pre tabindex="0" id="line-620"><code>忍术增益 <i>=</i> 忍术威力增加 <i>×</i> 表里剑 <i>×</i> 忍神之道 <i>×</i> 祓除常世·蓄</code></pre>
+<pre tabindex="0" id="line-624"><code>忍术增益 <i>=</i> 忍术威力增加 <i>×</i> 表里剑 <i>×</i> 忍神之道 <i>×</i> 祓除常世·蓄</code></pre>
 <ul>
-<li id="line-622"><span class="term">忍术威力增加</span>：取最高。
+<li id="line-626"><span class="term">忍术威力增加</span>：取最高。
 <ul>
-<li id="line-622-1">回天之法提供 1.12。
+<li id="line-626-1">回天之法提供 1.12。
 </li>
-<li id="line-622-2">强术符提供 1.20。
+<li id="line-626-2">强术符提供 1.20。
 </li>
 </ul>
 </li>
-<li id="line-623"><span class="term">表里剑</span>（柳生表里剑4）：6～9 层依次为 1.12、1.15、1.18、1.20。
+<li id="line-627"><span class="term">表里剑</span>（柳生表里剑4）：6～9 层依次为 1.12、1.15、1.18、1.20。
 </li>
-<li id="line-624"><span class="term">忍神之道</span>（爱宕权现7）：1～9 层依次为 1.07、1.10、1.13、1.16、1.19、1.21、1.25、1.30、1.35。
+<li id="line-628"><span class="term">忍神之道</span>（爱宕权现7）：1～9 层依次为 1.07、1.10、1.13、1.16、1.19、1.21、1.25、1.30、1.35。
 </li>
-<li id="line-625"><span class="term">祓除常世·蓄</span>（伊邪那岐5）：1.12。
+<li id="line-629"><span class="term">祓除常世·蓄</span>（伊邪那岐5）：1.12。
 </li>
 </ul>
 <h2 id="背击风格与武技强化修正-c">背击风格与武技强化修正 C</h2>
-<pre tabindex="0" id="line-629"><code>C <i>=</i> MERGE(风格修正, 背击和偷袭修正, 武技强化修正, 投射物修正)</code></pre>
-<p id="line-633"><span class="term">风格修正</span>：武士为 1，忍者为 0.65。</p>
+<pre tabindex="0" id="line-633"><code>C <i>=</i> MERGE(风格修正, 背击和偷袭修正, 武技强化修正, 投射物修正)</code></pre>
+<p id="line-637"><span class="term">风格修正</span>：武士为 1，忍者为 0.65。</p>
 <h3 id="视作武士风格的攻击">视作武士风格的攻击</h3>
-<p id="line-637">以下攻击总是视作武士风格，使用武士风格的背击和偷袭修正、风格修正。</p>
+<p id="line-641">以下攻击总是视作武士风格，使用武士风格的背击和偷袭修正、风格修正。</p>
 <ul>
-<li id="line-639"><span class="term">追击</span>：忍双刀、锁镰、旋棍、机关棍、手甲钩、忍盾矛。
+<li id="line-643"><span class="term">追击</span>：忍双刀、锁镰、旋棍、机关棍、手甲钩、忍盾矛。
 </li>
-<li id="line-640"><span class="term">近身刺击</span>：忍双刀、锁镰、手斧的部分命中。
+<li id="line-644"><span class="term">近身刺击</span>：忍双刀、锁镰、手斧的部分命中。
 </li>
-<li id="line-641"><span class="term">忍术</span>：冰滑阵、龙卷阵、雷缚阵、炎祓阵、影舞。
+<li id="line-645"><span class="term">忍术</span>：冰滑阵、龙卷阵、雷缚阵、炎祓阵、影舞。
 </li>
-<li id="line-642"><span class="term">阴阳术</span>：波动符、斩冲符、宿心解放符、发气符、火/水/雷/风弹符、火爆/水牙/雷霆/风箭符、从（火/水/雷/风）符、式神符·（火/水/雷/风）卒。
+<li id="line-646"><span class="term">阴阳术</span>：波动符、斩冲符、宿心解放符、发气符、火/水/雷/风弹符、火爆/水牙/雷霆/风箭符、从（火/水/雷/风）符、式神符·（火/水/雷/风）卒。
 </li>
-<li id="line-643"><span class="term">道具</span>：天狗团扇。
+<li id="line-647"><span class="term">道具</span>：天狗团扇。
 </li>
-<li id="line-644"><span class="term">守护灵技</span>：部分守护灵技视作武士，例如雷爪踢、劫火烈足的本体命中。
+<li id="line-648"><span class="term">守护灵技</span>：部分守护灵技视作武士，例如雷爪踢、劫火烈足的本体命中。
 </li>
 </ul>
 <h3 id="背击和偷袭修正">背击和偷袭修正</h3>
-<pre tabindex="0" id="line-648"><code>背击和偷袭修正 <i>=</i> 基础修正 <i>×</i> 夜波修正</code></pre>
-<p id="line-652"><span class="term">夜波修正</span>（忍盾矛）：通过夜波效果将不是背击的攻击视作背击时，为 0.7。</p>
-<div class="table-wrap" tabindex="0"><table><thead><tr id="line-654"><th>敌人状态</th><th class="numeric">基础修正(武士)</th><th class="numeric">基础修正(忍者)</th></tr></thead><tbody><tr id="line-656"><td>正面，已察觉</td><td class="numeric">1.00</td><td class="numeric">1.00</td></tr><tr id="line-657"><td>背面，已察觉，精力未耗尽</td><td class="numeric">1.20</td><td class="numeric">2.60</td></tr><tr id="line-658"><td>背面，已察觉，精力耗尽</td><td class="numeric">1.10</td><td class="numeric">1.70</td></tr><tr id="line-659"><td>正面，未察觉</td><td class="numeric">1.50</td><td class="numeric">1.50</td></tr><tr id="line-660"><td>背面，未察觉</td><td class="numeric">1.50</td><td class="numeric">2.80</td></tr></tbody></table></div>
-<p id="line-662">背部攻击伤害词条的修正在 A 区，不参与此处计算。部分攻击即使玩家在敌人正面也可能变为背击，例如猛炎祸的火柱。</p>
+<pre tabindex="0" id="line-652"><code>背击和偷袭修正 <i>=</i> 基础修正 <i>×</i> 夜波修正</code></pre>
+<p id="line-656"><span class="term">夜波修正</span>（忍盾矛）：通过夜波效果将不是背击的攻击视作背击时，为 0.7。</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr id="line-658"><th>敌人状态</th><th class="numeric">基础修正(武士)</th><th class="numeric">基础修正(忍者)</th></tr></thead><tbody><tr id="line-660"><td>正面，已察觉</td><td class="numeric">1.00</td><td class="numeric">1.00</td></tr><tr id="line-661"><td>背面，已察觉，精力未耗尽</td><td class="numeric">1.20</td><td class="numeric">2.60</td></tr><tr id="line-662"><td>背面，已察觉，精力耗尽</td><td class="numeric">1.10</td><td class="numeric">1.70</td></tr><tr id="line-663"><td>正面，未察觉</td><td class="numeric">1.50</td><td class="numeric">1.50</td></tr><tr id="line-664"><td>背面，未察觉</td><td class="numeric">1.50</td><td class="numeric">2.80</td></tr></tbody></table></div>
+<p id="line-666">背部攻击伤害词条的修正在 A 区，不参与此处计算。部分攻击即使玩家在敌人正面也可能变为背击，例如猛炎祸的火柱。</p>
 <h3 id="武技强化修正">武技强化修正</h3>
-<pre tabindex="0" id="line-666"><code>武技强化修正 <i>=</i> (1 <i>+</i> 0.1r) <i>×</i> (1 <i>+</i> 0.1c)    地狱武技的物理伤害
+<pre tabindex="0" id="line-670"><code>武技强化修正 <i>=</i> (1 <i>+</i> 0.1r) <i>×</i> (1 <i>+</i> 0.1c)    地狱武技的物理伤害
              <i>=</i> 1                          地狱武技的属性伤害
              <i>=</i> 1.50                       非地狱武技且神宝强化体力伤害
              <i>=</i> 1                          其余情况</code></pre>
-<p id="line-673">神宝强化武技根据武技类型从 1.5 倍体力伤害和 1.2 倍精力伤害中二选一。例如，踢击（刀）只强化精力伤害。</p>
-<p id="line-675">旭光（忍刀）和地杀（手斧）疑似可以成为神宝强化武技，此时只使用地狱武技倍率，不使用神宝强化。</p>
-<p id="line-677"><span class="term">爱用度等级 r</span>：爱用度达到 0/550/750/900/999 时分别为 0/1/2/3/4 级。</p>
-<p id="line-679"><span class="term">武器稀有度编号 c</span>：粗物、名器、大名器、特级大名器、神器、神宝依次为 0～5。</p>
-<p id="line-681">例如，神器在 0/999 爱用度时，地狱武技物理伤害倍率分别为 <strong>1.40/1.96</strong>，神宝分别为 <strong>1.50/2.10</strong>。</p>
+<p id="line-677">神宝强化武技根据武技类型从 1.5 倍体力伤害和 1.2 倍精力伤害中二选一。例如，踢击（刀）只强化精力伤害。</p>
+<p id="line-679">旭光（忍刀）和地杀（手斧）疑似可以成为神宝强化武技，此时只使用地狱武技倍率，不使用神宝强化。</p>
+<p id="line-681"><span class="term">爱用度等级 r</span>：爱用度达到 0/550/750/900/999 时分别为 0/1/2/3/4 级。</p>
+<p id="line-683"><span class="term">武器稀有度编号 c</span>：粗物、名器、大名器、特级大名器、神器、神宝依次为 0～5。</p>
+<p id="line-685">例如，神器在 0/999 爱用度时，地狱武技物理伤害倍率分别为 <strong>1.40/1.96</strong>，神宝分别为 <strong>1.50/2.10</strong>。</p>
 <h3 id="投射物修正">投射物修正</h3>
-<p id="line-685">默认为 1。太山发止等投掷武技的距离衰减通过改变动作值实现，不另计投射物修正。</p>
+<p id="line-689">默认为 1。太山发止等投掷武技的距离衰减通过改变动作值实现，不另计投射物修正。</p>
 <ul>
-<li id="line-687"><span class="term">三射寸刻</span>（弓）：后续两箭的物理伤害为 0.6 倍。
+<li id="line-691"><span class="term">三射寸刻</span>（弓）：后续两箭的物理伤害为 0.6 倍。
 </li>
-<li id="line-688"><span class="term">合岚</span>（手斧）、<span class="term">风车手里剑</span>（忍术）：根据投射物速度从低到高获得0.6/0.8/1.0三挡修正。出手时速度最高，逐渐减速到达远点，再加速返回，即将回手、命中敌人、撞墙时一定程度减速
+<li id="line-692"><span class="term">合岚</span>（手斧）、<span class="term">风车手里剑</span>（忍术）：根据投射物速度从低到高获得0.6/0.8/1.0三挡修正。出手时速度最高，逐渐减速到达远点，再加速返回，即将回手、命中敌人、撞墙时一定程度减速
 </li>
 </ul>
 <h2 id="敌人临时承伤-d">敌人临时承伤 D</h2>
-<pre tabindex="0" id="line-692"><code>D <i>=</i> MERGE(min(关卡配置倍率, 一难强化上限), 增伤debuff)</code></pre>
-<p id="line-696"><span class="term">关卡配置倍率</span>：特定关卡赋予特定个体的额外修正。例如「追求长生不老」中，与独眼鬼交战的两名盗贼为 1.1，独眼鬼为 0.8。</p>
-<p id="line-698"><span class="term">一难强化上限</span>：无一难的敌人无上限。受任意一种一难强化的地狱附身敌人为 0.9，受任意一种一难强化的其它敌人为 1。强化重战小地狱或敌方据点时，部分敌人也按地狱附身计算。</p>
+<pre tabindex="0" id="line-696"><code>D <i>=</i> MERGE(min(关卡配置倍率, 一难强化上限), 增伤debuff)</code></pre>
+<p id="line-700"><span class="term">关卡配置倍率</span>：特定关卡赋予特定个体的额外修正。例如「追求长生不老」中，与独眼鬼交战的两名盗贼为 1.1，独眼鬼为 0.8。</p>
+<p id="line-702"><span class="term">一难强化上限</span>：无一难的敌人无上限。受任意一种一难强化的地狱附身敌人为 0.9，受任意一种一难强化的其它敌人为 1。强化重战小地狱或敌方据点时，部分敌人也按地狱附身计算。</p>
 <h3 id="增伤debuff">增伤debuff</h3>
-<pre tabindex="0" id="line-702"><code>增伤debuff <i>=</i> 承受伤害增加 <i>×</i> 混沌 <i>×</i> 水异常 <i>×</i> 承受属性伤害增加 <i>×</i> 微弱狱光 <i>×</i> 破魔之光</code></pre>
+<pre tabindex="0" id="line-706"><code>增伤debuff <i>=</i> 承受伤害增加 <i>×</i> 混沌 <i>×</i> 水异常 <i>×</i> 承受属性伤害增加 <i>×</i> 微弱狱光 <i>×</i> 破魔之光</code></pre>
 <ul>
-<li id="line-706"><span class="term">承受伤害增加</span>：只取最先施加的。
+<li id="line-710"><span class="term">承受伤害增加</span>：只取最先施加的。
 <ul>
-<li id="line-706-1">月读3 1.10。
+<li id="line-710-1">月读3 1.10。
 </li>
-<li id="line-706-2">克刚破铠之法 1.12。
+<li id="line-710-2">克刚破铠之法 1.12。
 </li>
-<li id="line-706-3">克金符 1.20。
+<li id="line-710-3">克金符 1.20。
 </li>
-<li id="line-706-4">箭弹命中时施加承受伤害增加、追击和近身刺击施加防御力降低（前田家、死战之型）均为 1.30。
+<li id="line-710-4">箭弹命中时施加承受伤害增加、追击和近身刺击施加防御力降低（前田家、死战之型）均为 1.30。
 </li>
 </ul>
 </li>
-<li id="line-707"><span class="term">混沌</span>：混沌2为1.4，混沌3/4为1.7。
+<li id="line-711"><span class="term">混沌</span>：混沌2为1.4，混沌3/4为1.7。
 </li>
-<li id="line-708"><span class="term">水异常</span>（仅物理）：1.20。
+<li id="line-712"><span class="term">水异常</span>（仅物理）：1.20。
 </li>
-<li id="line-709"><span class="term">承受属性伤害增加</span>（仅属性）：龙怒之法、吼龙格挡均为 1.10。
+<li id="line-713"><span class="term">承受属性伤害增加</span>（仅属性）：龙怒之法、吼龙格挡均为 1.10。
 </li>
-<li id="line-710"><span class="term">微弱狱光</span>（牛头天王4，仅属性）：1.15。近距离攻击造成伤害时有 20% 概率施加给敌人。
+<li id="line-714"><span class="term">微弱狱光</span>（牛头天王4，仅属性）：1.15。近距离攻击造成伤害时有 20% 概率施加给敌人。
 </li>
-<li id="line-711"><span class="term">破魔之光</span>（清水寺灯笼互动）：1.50。
+<li id="line-715"><span class="term">破魔之光</span>（清水寺灯笼互动）：1.50。
 </li>
 </ul>
 <h2 id="钝击惩罚-e">钝击惩罚 E</h2>
-<p id="line-715"><span class="term">钝击惩罚</span>：默认为 1，钝击为 0.8。招式中的钝击部分(如轰压的冲锋)、用钝器类武器打出的攻击都被判定钝击。守护灵技不吃钝击惩罚。</p>
-<p id="line-717"><strong>钝器清单</strong></p>
+<p id="line-719"><span class="term">钝击惩罚</span>：默认为 1，钝击为 0.8。招式中的钝击部分(如轰压的冲锋)、用钝器类武器打出的攻击都被判定钝击。守护灵技不吃钝击惩罚。</p>
+<p id="line-721"><strong>钝器清单</strong></p>
 <ul>
-<li id="line-719"><span class="term">徒手</span>：含武技中的徒手部分。
+<li id="line-723"><span class="term">徒手</span>：含武技中的徒手部分。
 </li>
-<li id="line-720"><span class="term">旋棍、机关棍</span>：全部具名武器。
+<li id="line-724"><span class="term">旋棍、机关棍</span>：全部具名武器。
 </li>
-<li id="line-721"><span class="term">木制武器</span>：木刀、双木刀、木枪、大木太刀。
+<li id="line-725"><span class="term">木制武器</span>：木刀、双木刀、木枪、大木太刀。
 </li>
-<li id="line-722"><span class="term">斧</span>：木制大槌、独脚踏鞴之锤、赤栎大槌、青铜大锤、刀匠之锤、断枪大槌、勇僧大槌、碎岩大槌、破邪大槌、鬼神大槌、玄翁大槌、酒吞童子的铁棒。
+<li id="line-726"><span class="term">斧</span>：木制大槌、独脚踏鞴之锤、赤栎大槌、青铜大锤、刀匠之锤、断枪大槌、勇僧大槌、碎岩大槌、破邪大槌、鬼神大槌、玄翁大槌、酒吞童子的铁棒。
 </li>
-<li id="line-723"><span class="term">手甲</span>：皮手甲、足轻手甲、足轻大将手甲、武艺者手甲、侍大将手甲、山伏手甲、白莲手甲、朱漆手甲、鬼腕甲、辟邪手甲、大名手甲、高手手甲、大风手甲、百雷手甲。
+<li id="line-727"><span class="term">手甲</span>：皮手甲、足轻手甲、足轻大将手甲、武艺者手甲、侍大将手甲、山伏手甲、白莲手甲、朱漆手甲、鬼腕甲、辟邪手甲、大名手甲、高手手甲、大风手甲、百雷手甲。
 </li>
-<li id="line-724"><span class="term">手甲钩</span>：皮手甲钩、下忍手甲钩、中忍手甲钩、武艺者手甲钩、风魔首领手甲钩、上忍手甲钩、山伏手甲钩、白莲手甲钩、首领手甲钩、高手手甲钩、大风手甲钩、百雷手甲钩。
+<li id="line-728"><span class="term">手甲钩</span>：皮手甲钩、下忍手甲钩、中忍手甲钩、武艺者手甲钩、风魔首领手甲钩、上忍手甲钩、山伏手甲钩、白莲手甲钩、首领手甲钩、高手手甲钩、大风手甲钩、百雷手甲钩。
 </li>
 </ul>
-<p id="line-726">不是所有锤都是钝器(如地狱棍棒)，步兵盾矛存疑。大约一半的手甲是钝器，另一半不是，未发现明显的区分手段。</p>
+<p id="line-730">不是所有锤都是钝器(如地狱棍棒)，步兵盾矛存疑。大约一半的手甲是钝器，另一半不是，未发现明显的区分手段。</p>
 <h2 id="术力地狱常暗修正-f">术力地狱常暗修正 F</h2>
-<pre tabindex="0" id="line-730"><code>F <i>=</i> MERGE(术力倍率, 地狱武器/武技低血量修正, 地狱修正, 常暗修正)</code></pre>
-<p id="line-734"><span class="term">常暗修正</span>：默认为 1，常暗内使用的使役符/守护灵技为 1.1。</p>
+<pre tabindex="0" id="line-734"><code>F <i>=</i> MERGE(术力倍率, 地狱武器/武技低血量修正, 地狱修正, 常暗修正)</code></pre>
+<p id="line-738"><span class="term">常暗修正</span>：默认为 1，常暗内使用的使役符/守护灵技为 1.1。</p>
 <h3 id="术力倍率">术力倍率</h3>
-<pre tabindex="0" id="line-738"><code>术力倍率 <i>=</i> PLERP(术力)</code></pre>
-<p id="line-742">忍术取忍术力，阴阳术（含使役符）取阴阳术力，其它情况术力倍率为 1。</p>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;术力倍率&quot;,&quot;xLabel&quot;:&quot;术力&quot;,&quot;x&quot;:[&quot;10&quot;,&quot;200&quot;,&quot;400&quot;,&quot;600&quot;,&quot;800&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;忍术倍率&quot;,&quot;values&quot;:[&quot;1&quot;,&quot;1.25&quot;,&quot;1.40&quot;,&quot;1.50&quot;,&quot;1.55&quot;],&quot;slopes&quot;:[&quot;约 0.001316&quot;,&quot;0.00075&quot;,&quot;0.0005&quot;,&quot;0.00025&quot;]},{&quot;label&quot;:&quot;阴阳术（含使役符）倍率&quot;,&quot;values&quot;:[&quot;1&quot;,&quot;1.175&quot;,&quot;1.275&quot;,&quot;1.35&quot;,&quot;1.40&quot;],&quot;slopes&quot;:[&quot;约 0.000921&quot;,&quot;0.0005&quot;,&quot;0.000375&quot;,&quot;0.00025&quot;]}],&quot;tail&quot;:[&quot;800 以上&quot;,&quot;1.55&quot;,&quot;0&quot;,&quot;1.40&quot;,&quot;0&quot;]}"><table><thead><tr id="line-744"><th class="numeric">术力区间</th><th class="numeric">忍术倍率</th><th class="numeric">每点收益</th><th class="numeric">阴阳术（含使役符）倍率</th><th class="numeric">每点收益</th></tr></thead><tbody><tr id="line-746"><td class="numeric">10～200</td><td class="numeric">1～1.25</td><td class="numeric">约 0.001316</td><td class="numeric">1～1.175</td><td class="numeric">约 0.000921</td></tr><tr id="line-747"><td class="numeric">200～400</td><td class="numeric">1.25～1.40</td><td class="numeric">0.00075</td><td class="numeric">1.175～1.275</td><td class="numeric">0.0005</td></tr><tr id="line-748"><td class="numeric">400～600</td><td class="numeric">1.40～1.50</td><td class="numeric">0.0005</td><td class="numeric">1.275～1.35</td><td class="numeric">0.000375</td></tr><tr id="line-749"><td class="numeric">600～800</td><td class="numeric">1.50～1.55</td><td class="numeric">0.00025</td><td class="numeric">1.35～1.40</td><td class="numeric">0.00025</td></tr><tr id="line-750"><td class="numeric">800 以上</td><td class="numeric">1.55</td><td class="numeric">0</td><td class="numeric">1.40</td><td class="numeric">0</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-742"><code>术力倍率 <i>=</i> PLERP(术力)</code></pre>
+<p id="line-746">忍术取忍术力，阴阳术（含使役符）取阴阳术力，其它情况术力倍率为 1。</p>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;术力倍率&quot;,&quot;xLabel&quot;:&quot;术力&quot;,&quot;x&quot;:[&quot;10&quot;,&quot;200&quot;,&quot;400&quot;,&quot;600&quot;,&quot;800&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;忍术倍率&quot;,&quot;values&quot;:[&quot;1&quot;,&quot;1.25&quot;,&quot;1.40&quot;,&quot;1.50&quot;,&quot;1.55&quot;],&quot;slopes&quot;:[&quot;约 0.001316&quot;,&quot;0.00075&quot;,&quot;0.0005&quot;,&quot;0.00025&quot;]},{&quot;label&quot;:&quot;阴阳术（含使役符）倍率&quot;,&quot;values&quot;:[&quot;1&quot;,&quot;1.175&quot;,&quot;1.275&quot;,&quot;1.35&quot;,&quot;1.40&quot;],&quot;slopes&quot;:[&quot;约 0.000921&quot;,&quot;0.0005&quot;,&quot;0.000375&quot;,&quot;0.00025&quot;]}],&quot;tail&quot;:[&quot;800 以上&quot;,&quot;1.55&quot;,&quot;0&quot;,&quot;1.40&quot;,&quot;0&quot;]}"><table><thead><tr id="line-748"><th class="numeric">术力区间</th><th class="numeric">忍术倍率</th><th class="numeric">每点收益</th><th class="numeric">阴阳术（含使役符）倍率</th><th class="numeric">每点收益</th></tr></thead><tbody><tr id="line-750"><td class="numeric">10～200</td><td class="numeric">1～1.25</td><td class="numeric">约 0.001316</td><td class="numeric">1～1.175</td><td class="numeric">约 0.000921</td></tr><tr id="line-751"><td class="numeric">200～400</td><td class="numeric">1.25～1.40</td><td class="numeric">0.00075</td><td class="numeric">1.175～1.275</td><td class="numeric">0.0005</td></tr><tr id="line-752"><td class="numeric">400～600</td><td class="numeric">1.40～1.50</td><td class="numeric">0.0005</td><td class="numeric">1.275～1.35</td><td class="numeric">0.000375</td></tr><tr id="line-753"><td class="numeric">600～800</td><td class="numeric">1.50～1.55</td><td class="numeric">0.00025</td><td class="numeric">1.35～1.40</td><td class="numeric">0.00025</td></tr><tr id="line-754"><td class="numeric">800 以上</td><td class="numeric">1.55</td><td class="numeric">0</td><td class="numeric">1.40</td><td class="numeric">0</td></tr></tbody></table></div>
 <h3 id="地狱武器武技低血量修正">地狱武器/武技低血量修正</h3>
-<pre tabindex="0" id="line-754"><code>地狱武器/武技低血量修正 <i>=</i> PLERP(命中时体力百分比向下取整)</code></pre>
-<p id="line-758">使用地狱武器或地狱武技时，体力越低伤害越高。99化身时不吃修正。</p>
-<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;地狱武器/武技低血量修正&quot;,&quot;xLabel&quot;:&quot;剩余体力&quot;,&quot;x&quot;:[&quot;0%&quot;,&quot;30%&quot;,&quot;50%&quot;,&quot;80%&quot;,&quot;100%&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;地狱武器/武技低血量修正&quot;,&quot;values&quot;:[&quot;1.50&quot;,&quot;1.20&quot;,&quot;1.15&quot;,&quot;1.10&quot;,&quot;1.05&quot;]}]}"><table><thead><tr id="line-760"><th>剩余体力</th><th class="numeric">0%</th><th class="numeric">30%</th><th class="numeric">50%</th><th class="numeric">80%</th><th class="numeric">100%</th></tr></thead><tbody><tr id="line-762"><td>地狱武器/武技低血量修正</td><td class="numeric">1.50</td><td class="numeric">1.20</td><td class="numeric">1.15</td><td class="numeric">1.10</td><td class="numeric">1.05</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-758"><code>地狱武器/武技低血量修正 <i>=</i> PLERP(命中时体力百分比向下取整)</code></pre>
+<p id="line-762">使用地狱武器或地狱武技时，体力越低伤害越高。</p>
+<p id="line-763">99化身时不吃修正。</p>
+<p id="line-764">投射物无法读到角色血量，固定使用默认值的修正即1.05。此修正为特例，其它修正都能被投射物正确获取实时或快照状态。</p>
+<div class="table-wrap" tabindex="0" data-curve="{&quot;title&quot;:&quot;地狱武器/武技低血量修正&quot;,&quot;xLabel&quot;:&quot;剩余体力&quot;,&quot;x&quot;:[&quot;0%&quot;,&quot;30%&quot;,&quot;50%&quot;,&quot;80%&quot;,&quot;100%&quot;],&quot;series&quot;:[{&quot;label&quot;:&quot;地狱武器/武技低血量修正&quot;,&quot;values&quot;:[&quot;1.50&quot;,&quot;1.20&quot;,&quot;1.15&quot;,&quot;1.10&quot;,&quot;1.05&quot;]}]}"><table><thead><tr id="line-766"><th>剩余体力</th><th class="numeric">0%</th><th class="numeric">30%</th><th class="numeric">50%</th><th class="numeric">80%</th><th class="numeric">100%</th></tr></thead><tbody><tr id="line-768"><td>地狱武器/武技低血量修正</td><td class="numeric">1.50</td><td class="numeric">1.20</td><td class="numeric">1.15</td><td class="numeric">1.10</td><td class="numeric">1.05</td></tr></tbody></table></div>
 <h3 id="地狱修正">地狱修正</h3>
-<pre tabindex="0" id="line-766"><code>地狱修正(守护灵技能) <i>=</i> (1.50 <i>−</i> 0.005 <i>×</i> 体力百分比向下取整) <i>×</i> (1 <i>+</i> 绘卷规则修正)
+<pre tabindex="0" id="line-772"><code>地狱修正(守护灵技能) <i>=</i> (1.50 <i>−</i> 0.005 <i>×</i> 体力百分比向下取整) <i>×</i> (1 <i>+</i> 绘卷规则修正)
 地狱修正(使役符) <i>=</i> 1.10</code></pre>
-<p id="line-771">对地狱内使用的使役符/守护灵技生效。</p>
+<p id="line-777">对地狱内使用的使役符/守护灵技生效。</p>
 <h2 id="间接加成-g">间接加成 G</h2>
-<pre tabindex="0" id="line-775"><code>G <i>=</i> MERGE(1 <i>+</i> SUM(九十九化身/守护灵技/使役符伤害), 双属性修正,
+<pre tabindex="0" id="line-781"><code>G <i>=</i> MERGE(1 <i>+</i> SUM(九十九化身/守护灵技/使役符伤害), 双属性修正,
       对异常敌人的守护灵技伤害, 强化守护灵技)</code></pre>
-<p id="line-780"><span class="term">双属性修正</span>（倍率）：武器的「赋予双属性」词条，一个属性 0.8，另一个 1.2（1.2 加算，0.8 乘算）。</p>
-<p id="line-782"><span class="term">对异常敌人的守护灵技伤害</span>：按麻痹、毒、风、雷、水、火的顺序，取敌人已具有且增伤大于 0 的第一项。例如对毒增伤20%，对火增伤30%，敌人同时具有毒火时只有20%生效，敌人只具有火时增伤30%。</p>
-<p id="line-784"><span class="term">强化守护灵技</span>（绘卷特殊规则）：三档依次为 1.05、1.15、1.20。</p>
+<p id="line-786"><span class="term">双属性修正</span>（倍率）：武器的「赋予双属性」词条，一个属性 0.8，另一个 1.2（1.2 加算，0.8 乘算）。</p>
+<p id="line-788"><span class="term">对异常敌人的守护灵技伤害</span>：按麻痹、毒、风、雷、水、火的顺序，取敌人已具有且增伤大于 0 的第一项。例如对毒增伤20%，对火增伤30%，敌人同时具有毒火时只有20%生效，敌人只具有火时增伤30%。</p>
+<p id="line-790"><span class="term">强化守护灵技</span>（绘卷特殊规则）：三档依次为 1.05、1.15、1.20。</p>
 <h3 id="九十九化身守护灵技使役符伤害">九十九化身/守护灵技/使役符伤害</h3>
 <ul>
-<li id="line-788">九十九化身时造成的伤害增加
+<li id="line-794">九十九化身时造成的伤害增加
 </li>
-<li id="line-789">九十九化身时的属性伤害
+<li id="line-795">九十九化身时的属性伤害
 </li>
-<li id="line-790">守护灵技的伤害
+<li id="line-796">守护灵技的伤害
 </li>
-<li id="line-791">九十九化身时的守护灵技伤害
+<li id="line-797">九十九化身时的守护灵技伤害
 </li>
-<li id="line-792">守护灵技伤害（绝境）
+<li id="line-798">守护灵技伤害（绝境）
 </li>
-<li id="line-793">灵力全满时的守护灵技伤害
+<li id="line-799">灵力全满时的守护灵技伤害
 </li>
-<li id="line-794">守护灵技伤害（咒）：按咒和评级查<a href="ratings.html">D-A效果速查表</a>获取增伤百分比。
+<li id="line-800">守护灵技伤害（咒）：按咒和评级查<a href="ratings.html">D-A效果速查表</a>获取增伤百分比。
 </li>
-<li id="line-795">通往畜生道的指引：+30%。
+<li id="line-801">通往畜生道的指引：+30%。
 </li>
-<li id="line-796">咒之深奥（使役符）：+50%。阴阳术部分见 <a href="#被动增伤-a">A 区</a>。
+<li id="line-802">咒之深奥（使役符）：+50%。阴阳术部分见 <a href="#被动增伤-a">A 区</a>。
 </li>
-<li id="line-797">使役强击之法：+30%。
+<li id="line-803">使役强击之法：+30%。
 </li>
-<li id="line-798">实行祓除者5（神宝追加）：+15%。
+<li id="line-804">实行祓除者5（神宝追加）：+15%。
 </li>
-<li id="line-799">梦想乱世者5：+17%。
+<li id="line-805">梦想乱世者5：+17%。
 </li>
-<li id="line-800">猿田彦7：+35%。
+<li id="line-806">猿田彦7：+35%。
 </li>
-<li id="line-801">阴阳术·使役符伤害（修罗战场）：+25%。
+<li id="line-807">阴阳术·使役符伤害（修罗战场）：+25%。
 </li>
 </ul>
 <h2 id="伤害吸收率-h">伤害吸收率 H</h2>
-<pre tabindex="0" id="line-805"><code>H <i>=</i> 攻击类型吸收率 <i>×</i> 动作中吸收率 <i>×</i> 常驻吸收率</code></pre>
-<p id="line-809">各项吸收率由敌人模板决定。</p>
-<p id="line-811"><span class="term">动作中吸收率</span>：例如，飞缘魔在空中丢两轮飞镖时，吸收率为 1.5。</p>
-<p id="line-813"><span class="term">常驻吸收率</span>：相当于物理/属性抗性/弱点。例如，小海坊主的火属性吸收率为 2.3，水属性吸收率为 0（即免疫）。</p>
+<pre tabindex="0" id="line-811"><code>H <i>=</i> 攻击类型吸收率 <i>×</i> 动作中吸收率 <i>×</i> 常驻吸收率</code></pre>
+<p id="line-815">各项吸收率由敌人模板决定。</p>
+<p id="line-817"><span class="term">动作中吸收率</span>：例如，飞缘魔在空中丢两轮飞镖时，吸收率为 1.5。</p>
+<p id="line-819"><span class="term">常驻吸收率</span>：相当于物理/属性抗性/弱点。例如，小海坊主的火属性吸收率为 2.3，水属性吸收率为 0（即免疫）。</p>
 <h3 id="攻击类型吸收率仅物理">攻击类型吸收率（仅物理）</h3>
-<pre tabindex="0" id="line-817"><code>攻击类型吸收率 <i>=</i> MERGE(突刺类型常驻吸收率, 突刺类型动作中吸收率)
+<pre tabindex="0" id="line-823"><code>攻击类型吸收率 <i>=</i> MERGE(突刺类型常驻吸收率, 突刺类型动作中吸收率)
                <i>×</i> MERGE(斩打类型常驻吸收率, 斩打类型动作中吸收率, 投射物吸收率)</code></pre>
-<p id="line-822">物理攻击有三组互相独立的类型判定：突刺类型(突刺/非突刺/不适用)，斩打类型(斩击/钝击/不适用)，投射物类型(是/否)。</p>
-<p id="line-823">敌人对特定类型的攻击有常驻吸收率，部分动作还会额外计入动作中吸收率。可以理解为斩/打/射抗性/弱点。</p>
-<p id="line-825">斩击/钝击的判定同<a href="#钝击惩罚-e">钝击惩罚 E</a>。</p>
-<p id="line-826">投射物吸收率与斩打类型吸收率在同一组内合并，两者的判定和数值各自独立。</p>
-<p id="line-827">投射物只有常驻吸收率，没有动作中吸收率。</p>
-<p id="line-828">例如，<span class="term">妖蟹</span>对<span class="term">非突刺</span>和<span class="term">斩击</span>类型的常驻修正均为 0.8，没有动作中修正时，攻击类型吸收率为 <code class="expression">0.8 <i>×</i> 0.8 <i>=</i> 0.64</code>。</p>
+<p id="line-828">物理攻击有三组互相独立的类型判定：突刺类型(突刺/非突刺/不适用)，斩打类型(斩击/钝击/不适用)，投射物类型(是/否)。</p>
+<p id="line-829">敌人对特定类型的攻击有常驻吸收率，部分动作还会额外计入动作中吸收率。可以理解为斩/打/射抗性/弱点。</p>
+<p id="line-831">斩击/钝击的判定同<a href="#钝击惩罚-e">钝击惩罚 E</a>。</p>
+<p id="line-832">投射物吸收率与斩打类型吸收率在同一组内合并，两者的判定和数值各自独立。</p>
+<p id="line-833">投射物只有常驻吸收率，没有动作中吸收率。</p>
+<p id="line-834">例如，<span class="term">妖蟹</span>对<span class="term">非突刺</span>和<span class="term">斩击</span>类型的常驻修正均为 0.8，没有动作中修正时，攻击类型吸收率为 <code class="expression">0.8 <i>×</i> 0.8 <i>=</i> 0.64</code>。</p>
+<h2 id="格挡修正-i">格挡修正 I</h2>
+<pre tabindex="0" id="line-838"><code>I <i>=</i> 1       未格挡或攻击无视格挡
+  <i>=</i> 0       格挡时的物理伤害
+  <i>=</i> 0.30    格挡(武士)时属性伤害
+  <i>=</i> 0.50    格挡(忍者)时属性伤害</code></pre>
+<p id="line-845"><strong>风格取受击方当前风格。</strong> 部分敌人有指定风格，例如伊东一刀斋、太原雪斋为武士，风魔小太郎、杉谷善住坊为忍者。未指定风格时，游戏会根据所持近战武器调整风格。</p>
 <h2 id="实战伤害试算">实战伤害试算</h2>
-<p id="line-831">修罗战场第 8 层，忍盾矛满蓄力飞圆背击山姬。物理伤害 <strong>11688</strong>。</p>
+<p id="line-848">修罗战场第 8 层，忍盾矛满蓄力飞圆背击山姬。物理伤害 <strong>11688</strong>。</p>
 <div class="trial-images">
-<figure id="line-833"><button type="button" aria-label="放大查看，忍者风格　/　满蓄力　/　背击" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/hit.webp" width="2560" height="1440" alt="忍者风格　/　满蓄力　/　背击"></button><figcaption>忍者风格　/　满蓄力　/　背击</figcaption></figure>
+<figure id="line-850"><button type="button" aria-label="放大查看，忍者风格　/　满蓄力　/　背击" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/hit.webp" width="2560" height="1440" alt="忍者风格　/　满蓄力　/　背击"></button><figcaption>忍者风格　/　满蓄力　/　背击</figcaption></figure>
 </div>
 <h3 id="攻击力与防御力">攻击力与防御力</h3>
-<p id="line-837">先推算<a href="#近距离远程攻击力面板欺诈">实际攻击力</a>。武器面板攻击力 <strong>2915</strong>，因为是神器，等级、稀有度、爱用度补正合计 201，插值获得等级贡献 1350，40 加值获得强化贡献 2000，合计 3350。</p>
+<p id="line-854">先推算<a href="#近距离远程攻击力面板欺诈">实际攻击力</a>。武器面板攻击力 <strong>2915</strong>，因为是神器，等级、稀有度、爱用度补正合计 201，插值获得等级贡献 1350，40 加值获得强化贡献 2000，合计 3350。</p>
 <div class="trial-images">
-<figure id="line-839"><button type="button" aria-label="放大查看，妖雷盾矛　·　神器　/　等级 187　/　强化 +40" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/weapon.webp" width="1024" height="767" alt="妖雷盾矛　·　神器　/　等级 187　/　强化 +40"></button><figcaption>妖雷盾矛　·　神器　/　等级 187　/　强化 +40</figcaption></figure>
+<figure id="line-856"><button type="button" aria-label="放大查看，妖雷盾矛　·　神器　/　等级 187　/　强化 +40" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/weapon.webp" width="1024" height="767" alt="妖雷盾矛　·　神器　/　等级 187　/　强化 +40"></button><figcaption>妖雷盾矛　·　神器　/　等级 187　/　强化 +40</figcaption></figure>
 </div>
-<pre tabindex="0" id="line-841"><code>查表等级　等级 187 <i>+</i> 稀有度 4 <i>+</i> 爱用度 10 <i>=</i> 201
+<pre tabindex="0" id="line-858"><code>查表等级　等级 187 <i>+</i> 稀有度 4 <i>+</i> 爱用度 10 <i>=</i> 201
 等级贡献　1100 <i>+</i> 5 <i>×</i> (201 <i>−</i> 151) <i>=</i> 1350
 强化贡献　50 <i>×</i> 加值 40 <i>=</i> 2000
 面板贡献　向下取整(3350 <i>×</i> 面板系数 0.588) <i>=</i> 1969
 实际贡献　向下取整(3350 <i>×</i> 真实系数 0.7) <i>=</i> 2345
 攻击力 a <i>=</i> 面板攻击力 2915 <i>−</i> 1969 <i>+</i> 2345 <i>=</i> 3291</code></pre>
-<p id="line-850">山姬的基础防御力是 195，防御力成长系数是 100%，8 层敌人内部等级 735，防御力成长是 3450。</p>
-<pre tabindex="0" id="line-852"><code>山姬防御力 d <i>=</i> 195 <i>+</i> 3450 <i>=</i> 3645</code></pre>
+<p id="line-867">山姬的基础防御力是 195，防御力成长系数是 100%，8 层敌人内部等级 735，防御力成长是 3450。</p>
+<pre tabindex="0" id="line-869"><code>山姬防御力 d <i>=</i> 195 <i>+</i> 3450 <i>=</i> 3645</code></pre>
 <h3 id="v-基础伤害">V　基础伤害</h3>
-<p id="line-858">飞圆满蓄力的<a href="moves.html#忍盾矛-武技与技能-飞圆">物理动作值</a>为 <strong>168</strong>。攻击力落到 1300～7800 之间，使用<a href="#非守护灵攻击力倍率">简化公式</a>算出倍率为 5.091。部位修正为 1，敌人的精力归零但是没有进入处决状态，没有精力耗尽修正。</p>
-<pre tabindex="0" id="line-860"><code>攻击力倍率 <i>=</i> 1.8 <i>+</i> 3291 <i>×</i> 0.001 <i>=</i> 5.091
+<p id="line-875">飞圆满蓄力的<a href="moves.html#忍盾矛-武技与技能-飞圆">物理动作值</a>为 <strong>168</strong>。攻击力落到 1300～7800 之间，使用<a href="#非守护灵攻击力倍率">简化公式</a>算出倍率为 5.091。部位修正为 1，敌人的精力归零但是没有进入处决状态，没有精力耗尽修正。</p>
+<pre tabindex="0" id="line-877"><code>攻击力倍率 <i>=</i> 1.8 <i>+</i> 3291 <i>×</i> 0.001 <i>=</i> 5.091
 V₀ <i>=</i> 5 <i>×</i> 动作值 168 <i>×</i> 攻击力倍率 5.091 <i>=</i> 4276.44</code></pre>
-<p id="line-865">攻防差为 −354，首段为 V₀ 的 5% 即 213.822，首段加剩余的 70% 就是<a href="#攻防差修正-g">攻防差修正</a> g。</p>
-<pre tabindex="0" id="line-867"><code>攻防差　3291 <i>−</i> 3645 <i>=</i> <i>−</i>354
+<p id="line-882">攻防差为 −354，首段为 V₀ 的 5% 即 213.822，首段加剩余的 70% 就是<a href="#攻防差修正-g">攻防差修正</a> g。</p>
+<pre tabindex="0" id="line-884"><code>攻防差　3291 <i>−</i> 3645 <i>=</i> <i>−</i>354
 首段计入　4276.44 <i>×</i> 5% <i>=</i> 213.822
 第二段计入　(354 <i>−</i> 213.822) <i>×</i> 70% <i>=</i> 98.1246
 g <i>=</i> <i>−</i>(213.822 <i>+</i> 98.1246) <i>=</i> <i>−</i>311.9466
 V <i>=</i> 4276.44 <i>−</i> 311.9466 <i>=</i> 3964.4934</code></pre>
 <h3 id="a-被动增伤">A　被动增伤</h3>
-<p id="line-877">装备重量为 13.2，<a href="ratings.html#伤害反映装备重量">伤害反映（装备重量）</a>查表在 2.2% 和 2.6% 之间插值获得 2.328%。</p>
+<p id="line-894">装备重量为 13.2，<a href="ratings.html#伤害反映装备重量">伤害反映（装备重量）</a>查表在 2.2% 和 2.6% 之间插值获得 2.328%。</p>
 <div class="trial-images">
-<figure id="line-879"><button type="button" aria-label="放大查看，装备重量 13.2" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/weight.webp" width="2212" height="1863" alt="装备重量 13.2"></button><figcaption>装备重量 13.2</figcaption></figure>
-<figure id="line-880"><button type="button" aria-label="放大查看，武之深奥" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/scroll.webp" width="1121" height="973" alt="武之深奥"></button><figcaption>武之深奥</figcaption></figure>
+<figure id="line-896"><button type="button" aria-label="放大查看，装备重量 13.2" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/weight.webp" width="2212" height="1863" alt="装备重量 13.2"></button><figcaption>装备重量 13.2</figcaption></figure>
+<figure id="line-897"><button type="button" aria-label="放大查看，武之深奥" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/scroll.webp" width="1121" height="973" alt="武之深奥"></button><figcaption>武之深奥</figcaption></figure>
 </div>
-<pre tabindex="0" id="line-882"><code>装备重量 13.2 <i>×</i> 10 <i>=</i> 132　　评级 B
+<pre tabindex="0" id="line-899"><code>装备重量 13.2 <i>×</i> 10 <i>=</i> 132　　评级 B
 2.2% <i>+</i> (2.6% <i>−</i> 2.2%) <i>×</i> (132 <i>−</i> 100) <i>÷</i> (200 <i>−</i> 100) <i>=</i> 2.328%</code></pre>
-<p id="line-887">投掷武技有近战判定，没有本体判定。因此不吃近距离伤害（无伤），其余词条都生效，合计增伤 43.228%。</p>
+<p id="line-904">投掷武技有近战判定，没有本体判定。因此不吃近距离伤害（无伤），其余词条都生效，合计增伤 43.228%。</p>
 <div class="trial-images">
-<figure id="line-889"><button type="button" aria-label="放大查看，伤害反映（装备重量）　评级 B" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/bonuses.webp" width="1872" height="924" alt="伤害反映（装备重量）　评级 B"></button><figcaption>伤害反映（装备重量）　评级 B</figcaption></figure>
+<figure id="line-906"><button type="button" aria-label="放大查看，伤害反映（装备重量）　评级 B" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/bonuses.webp" width="1872" height="924" alt="伤害反映（装备重量）　评级 B"></button><figcaption>伤害反映（装备重量）　评级 B</figcaption></figure>
 </div>
-<div class="table-wrap" tabindex="0"><table><thead><tr id="line-891"><th><a href="#被动增伤-a">被动增伤</a></th><th class="numeric">增伤</th></tr></thead><tbody><tr id="line-893"><td>近距离攻击伤害</td><td class="numeric">1.9%</td></tr><tr id="line-894"><td>武技伤害</td><td class="numeric">21.4%</td></tr><tr id="line-895"><td>普通武技伤害</td><td class="numeric">8%</td></tr><tr id="line-896"><td>地狱武器伤害</td><td class="numeric">3.6%</td></tr><tr id="line-897"><td>武之深奥</td><td class="numeric">6%</td></tr><tr id="line-898"><td>伤害反映（装备重量）</td><td class="numeric">2.328%</td></tr><tr id="line-899"><td>近距离攻击伤害（无伤）</td><td class="numeric">无效</td></tr></tbody></table></div>
-<pre tabindex="0" id="line-901"><code>A <i>=</i> 1 <i>+</i> 43.228% <i>=</i> 1.43228</code></pre>
+<div class="table-wrap" tabindex="0"><table><thead><tr id="line-908"><th><a href="#被动增伤-a">被动增伤</a></th><th class="numeric">增伤</th></tr></thead><tbody><tr id="line-910"><td>近距离攻击伤害</td><td class="numeric">1.9%</td></tr><tr id="line-911"><td>武技伤害</td><td class="numeric">21.4%</td></tr><tr id="line-912"><td>普通武技伤害</td><td class="numeric">8%</td></tr><tr id="line-913"><td>地狱武器伤害</td><td class="numeric">3.6%</td></tr><tr id="line-914"><td>武之深奥</td><td class="numeric">6%</td></tr><tr id="line-915"><td>伤害反映（装备重量）</td><td class="numeric">2.328%</td></tr><tr id="line-916"><td>近距离攻击伤害（无伤）</td><td class="numeric">无效</td></tr></tbody></table></div>
+<pre tabindex="0" id="line-918"><code>A <i>=</i> 1 <i>+</i> 43.228% <i>=</i> 1.43228</code></pre>
 <h3 id="临时增伤-b-与背击风格修正-c">临时增伤 B 与背击风格修正 C</h3>
-<p id="line-907">此时生效的增伤 Buff 只有<a href="#宿心升华">宿心升华</a>和千手千变，千手千变要求本体判定不生效，<a href="#临时增伤-b">B 区</a>只有宿心的 1.45 倍。</p>
+<p id="line-924">此时生效的增伤 Buff 只有<a href="#宿心升华">宿心升华</a>和千手千变，千手千变要求本体判定不生效，<a href="#临时增伤-b">B 区</a>只有宿心的 1.45 倍。</p>
 <div class="trial-images">
-<figure id="line-909"><button type="button" aria-label="放大查看，宿心升华符　·　造成伤害增加　　千手千变　·　无效" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/buffs.webp" width="904" height="164" alt="宿心升华符　·　造成伤害增加　　千手千变　·　无效"></button><figcaption>宿心升华符　·　造成伤害增加　　千手千变　·　无效</figcaption></figure>
+<figure id="line-926"><button type="button" aria-label="放大查看，宿心升华符　·　造成伤害增加　　千手千变　·　无效" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/buffs.webp" width="904" height="164" alt="宿心升华符　·　造成伤害增加　　千手千变　·　无效"></button><figcaption>宿心升华符　·　造成伤害增加　　千手千变　·　无效</figcaption></figure>
 </div>
-<pre tabindex="0" id="line-911"><code>B <i>=</i> 1.45</code></pre>
-<p id="line-915"><a href="#背击和偷袭修正">C 区查表</a>，按已察觉、精力未耗尽时的背击计算。</p>
-<pre tabindex="0" id="line-917"><code>忍者风格 0.65 <i>×</i> 背击 2.60
+<pre tabindex="0" id="line-928"><code>B <i>=</i> 1.45</code></pre>
+<p id="line-932"><a href="#背击和偷袭修正">C 区查表</a>，按已察觉、精力未耗尽时的背击计算。</p>
+<pre tabindex="0" id="line-934"><code>忍者风格 0.65 <i>×</i> 背击 2.60
 C <i>=</i> MERGE(0.65, 2.60, 1, 1) <i>=</i> 1.69</code></pre>
 <h3 id="其余乘区-dh">其余乘区 D～H</h3>
-<p id="line-924"><a href="#敌人临时承伤-d">D</a>、<a href="#间接加成-g">G</a>、<a href="#伤害吸收率-h">H</a> 区都没有。</p>
+<p id="line-941"><a href="#敌人临时承伤-d">D</a>、<a href="#间接加成-g">G</a>、<a href="#伤害吸收率-h">H</a> 区都没有。</p>
 <ul>
-<li id="line-926"><a href="#钝击惩罚-e">E　钝击惩罚</a>　0.8　投出的盾牌为钝击。
+<li id="line-943"><a href="#钝击惩罚-e">E　钝击惩罚</a>　0.8　投出的盾牌为钝击。
 </li>
-<li id="line-927"><a href="#地狱武器武技低血量修正">F　地狱武器修正</a>　1.05　独立投射物按默认输入 100 查表。
+<li id="line-944"><a href="#地狱武器武技低血量修正">F　地狱武器修正</a>　1.05　独立投射物按默认输入 100 查表。
 </li>
 </ul>
 <h3 id="计算结果与实测对照">计算结果与实测对照</h3>
-<p id="line-931">将各项代入<a href="#总公式">总公式</a>，向下取整后，物理伤害为 <strong>11688</strong>，与实际结果一致。</p>
-<pre tabindex="0" id="line-933"><code>物理伤害 <i>=</i> 向下取整(V <i>×</i> A <i>×</i> B <i>×</i> C <i>×</i> D <i>×</i> E <i>×</i> F <i>×</i> G <i>×</i> H)
+<p id="line-948">将各项代入<a href="#总公式">总公式</a>，向下取整后，物理伤害为 <strong>11688</strong>，与实际结果一致。</p>
+<pre tabindex="0" id="line-950"><code>物理伤害 <i>=</i> 向下取整(V <i>×</i> A <i>×</i> B <i>×</i> C <i>×</i> D <i>×</i> E <i>×</i> F <i>×</i> G <i>×</i> H)
          <i>=</i> 向下取整(3964.4934 <i>×</i> 1.43228 <i>×</i> 1.45 <i>×</i> 1.69
                     <i>×</i> 1 <i>×</i> 0.8 <i>×</i> 1.05 <i>×</i> 1 <i>×</i> 1)
          <i>=</i> 向下取整(11688.253432…)
          <i>=</i> 11688</code></pre>
 <div class="trial-images">
-<figure id="line-941"><button type="button" aria-label="放大查看，录像红字　11688" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/damage.webp" width="2560" height="1440" alt="录像红字　11688"></button><figcaption>录像红字　11688</figcaption></figure>
+<figure id="line-958"><button type="button" aria-label="放大查看，录像红字　11688" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="feiyuan/damage.webp" width="2560" height="1440" alt="录像红字　11688"></button><figcaption>录像红字　11688</figcaption></figure>
 </div></article>
 </div>
 <dialog aria-label="搜索文档"><form method="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 16l5 5M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0Z"/></svg><input type="search" placeholder="搜索文档" aria-label="搜索文档"><button type="button" class="close" title="关闭" aria-label="关闭"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form><div class="results"></div></dialog>
