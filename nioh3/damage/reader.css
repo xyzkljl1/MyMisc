@@ -191,7 +191,7 @@ mark { color:var(--gold); background:var(--wash); font-weight:bold }
 .moves p { text-align:center; color:var(--muted) }
 .moves.effects :is(th,td) { text-align:left; white-space:normal; padding:12px 16px; overflow-wrap:anywhere }
 .moves.effects th:first-child { left:auto; min-width:0 }
-.effects :is(th,td):last-child { width:25% }
+.moves.effects :is(th,td):last-child { width:25%; text-align:right; white-space:nowrap }
 .effects tbody:target { background:var(--wash); box-shadow:inset 3px 0 var(--gold) }
 @media(max-width:860px) {
   :root { --bar:56px; --gutter:18px }
@@ -223,6 +223,8 @@ mark { color:var(--gold); background:var(--wash); font-weight:bold }
   .curve :is(th,td) { font-size:13px; padding:9px 8px }
 }
 @media(max-width:620px) {
+  .moves.effects :is(th,td) { padding:8px; min-width:6em }
+  .moves.effects :is(th,td):last-child { white-space:normal; overflow-wrap:normal }
   .move-filters { grid-template-columns:minmax(0,1fr) auto; gap:8px; margin-top:16px }
   .move-filters select { grid-column:1/-1 }
   .move-filters :is(select,input,button) { padding:0 9px }
